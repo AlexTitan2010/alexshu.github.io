@@ -1598,7 +1598,7 @@ window.LT_DATA.push({
      "options": [
       "Pernai",
       "Rytoj",
-      "Kitais metais"
+      "Poryt"
      ],
      "answer": "Pernai",
      "tr": "В прошлом году я был в Париже.",
@@ -1619,7 +1619,7 @@ window.LT_DATA.push({
      "options": [
       "Užvakar",
       "Poryt",
-      "Kitą savaitę"
+      "Rytoj"
      ],
      "answer": "Užvakar",
      "tr": "Позавчера я был у врача."

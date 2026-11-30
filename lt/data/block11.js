@@ -1,6 +1,6 @@
 window.LT_DATA = window.LT_DATA || [];
 window.LT_DATA.push({
- "order": 40,
+ "order": 70,
  "title": "1.1 · Kas tu? Прошлое, даты, работа",
  "subtitle": "Повторение A1.1 и следующий блок: прошедшее время, «тому назад», годы и даты, события жизни, работа, будущее и условное наклонение.",
  "sections": [
@@ -25,7 +25,7 @@ window.LT_DATA.push({
      "q": "Ką tu ___ savaitgalį?",
      "options": [
       "darei",
-      "darai",
+      "darėjai",
       "dariai"
      ],
      "answer": "darei",
