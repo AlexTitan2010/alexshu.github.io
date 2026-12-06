@@ -63,12 +63,12 @@ One-line summary: Alexandr Shulyakovskiy is a Senior Creative Producer in games 
 - Performance creative production: UA videos, gameplay assets, creative testing, iteration loops, and paid-channel production
 - ASO and storefront assets: screenshots, icons, store trailers, and Live Events art for Steam, App Store, Microsoft Store, Google Play, and Samsung Galaxy Store, with A/B-tested packages and icons
 - Creative operations: briefs, timelines, feedback loops, vendor coordination, budget discipline, and scalable delivery pipelines
-- Brand and player communication: partner-ready IP work, CRM and lifecycle creative, retention assets, and player-facing updates
+- Brand and player communication: partner-ready IP work, CRM and email creative, Live Ops assets, and player-facing updates
 - Livestream and broadcast: in-house production setup, run-of-show, vMix
 
 ### Skills and tools
 
-- Capabilities: UA creative production, performance creative, creative testing, ASO asset production, store A/B testing, CRM and lifecycle creative, gameplay capture, UGC production, A/B testing and experimentation
+- Capabilities: UA creative production, performance creative, creative testing, ASO asset production, store A/B testing, CRM and email creative, gameplay capture, UGC production, A/B testing and experimentation
 - Operations and delivery: project management, budget planning, vendor management, stakeholder communication, risk and blocker management, project documentation, cross-functional collaboration, brand safeguarding
 - Tools: Premiere Pro, After Effects, Photoshop, Frame.io, Figma, Miro, Jira, Sensor Tower, vMix, GenAI tools
 
