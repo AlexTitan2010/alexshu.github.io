@@ -128,5 +128,5 @@ Part of the Selected work section of the site.
 ## More on this site
 
 - [Portfolio one-pager (PDF)](https://alexshu.com/Portfolio.pdf)
-- [Privacy notice](https://alexshu.com/privacy/): no cookies, no analytics, no tracking
+- [Privacy notice](https://alexshu.com/privacy/): Google Analytics only with the visitor's consent; no forms, no ads
 - [Lithuanian trainer](https://alexshu.com/lt/): a Lithuanian language trainer with a Russian interface

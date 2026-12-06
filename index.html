@@ -17,8 +17,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="google-site-verification" content="Z_aGxRTA5hYbiosLalLzuqf87MAeCRNyDY2gS77u26Q" />
   <link rel="canonical" href="https://alexshu.com/" />
-  <link rel="icon" href="/favicon.ico" sizes="32x32" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="describedby" type="text/plain" href="https://alexshu.com/llms.txt" title="Profile for AI assistants (llms.txt)" />
   <meta name="theme-color" content="#050510" />
@@ -40,7 +39,7 @@
   <meta name="twitter:description" content="Senior Creative Producer in the games industry: video and content production, performance marketing creative, livestreams, and IP collaborations." />
 
   <style>
-    /* self-hosted fonts (SIL OFL 1.1, licences in assets/fonts/): no request to Google Fonts, so no visitor IP leaves this site */
+    /* self-hosted fonts (SIL OFL 1.1, licences in assets/fonts/): no request to Google Fonts */
     @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: swap;
       src: url("assets/fonts/jetbrains-mono-cyrillic-normal-400.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
     @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: swap;
@@ -802,6 +801,25 @@
     .foot-top { margin-top: 10px; color: var(--text); text-decoration: none; }
     .foot-privacy { color: var(--muted); font-size: .8rem; text-decoration: none; }
     .foot-privacy:hover, .foot-privacy:focus-visible { color: var(--text); text-decoration: underline; }
+    button.foot-privacy { background: none; border: 0; padding: 0; font: inherit; font-size: .8rem; cursor: pointer; }
+    /* analytics choice bar: the script shows it until the visitor chooses; without the script it stays hidden */
+    .consent {
+      position: fixed; left: 50%; bottom: 16px; z-index: 50; transform: translateX(-50%);
+      width: min(640px, calc(100% - 24px)); display: flex; align-items: center; gap: 16px;
+      padding: 14px 16px; border: 1px solid var(--hair); border-radius: var(--r);
+      background: rgba(10,10,22,.95); color: var(--muted); font: 400 13px/1.5 var(--font-sans);
+      box-shadow: 0 12px 32px rgba(0,0,0,.5);
+    }
+    .consent[hidden] { display: none; }
+    .consent p { flex: 1; }
+    .consent a { color: var(--gold); }
+    .consent-actions { display: flex; gap: 8px; flex-shrink: 0; }
+    .consent .btn { padding: 10px 18px; background: transparent; cursor: pointer; }
+    html.fly .consent { bottom: 76px; }   /* above the HUD pill, so "Scroll to start the flight" stays visible */
+    @media (max-width: 560px) {
+      .consent { flex-direction: column; align-items: stretch; gap: 12px; bottom: 12px; }
+      .consent-actions .btn { flex: 1; justify-content: center; }
+    }
 
     /* ============================================================
        5. RESPONSIVE
@@ -879,7 +897,7 @@
         "url": "https://alexshu.com/",
         "name": "Alexandr Shulyakovskiy — Senior Creative Producer in Games",
         "inLanguage": "en",
-        "dateModified": "2026-12-06T17:15:00+02:00",
+        "dateModified": "2026-12-06T18:35:00+02:00",
         "isPartOf": { "@id": "https://alexshu.com/#website" },
         "mainEntity": { "@id": "https://alexshu.com/#person" },
         "primaryImageOfPage": { "@type": "ImageObject", "url": "https://alexshu.com/assets/og-card.png", "width": 1200, "height": 630 },
@@ -1658,10 +1676,19 @@
       <span>Based in the EU</span>
       <a class="foot-top mono" href="#hero" data-station="0">Back to top ↑</a>
       <a class="foot-privacy" href="privacy/">Privacy</a>
+      <button type="button" class="foot-privacy" id="consentOpen" hidden>Analytics choice</button>
       <a class="foot-privacy" href="llms.txt">Profile for AI assistants (llms.txt)</a>
     </div>
   </div>
 </footer>
+
+<div class="consent" id="consent" role="region" aria-label="Analytics choice" hidden>
+  <p>Can I count your visit with Google Analytics? It sets cookies only if you allow it. <a href="privacy/">Privacy notice</a></p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn--ghost" data-consent="denied">Decline</button>
+    <button type="button" class="btn btn--ghost" data-consent="granted">Allow</button>
+  </div>
+</div>
 
 <script>
 (function () {
@@ -1684,7 +1711,7 @@
   /* ---------------- menu ---------------- */
   var burger = $('#burger'), menu = $('#menu');
   /* everything outside the menu + burger goes inert while the menu is open (focus stays inside) */
-  var menuOutside = [$('#main'), $('footer'), $('.nav'), $('.btn-mail'), $('.wordmark'), $('.head-actions .sound')];
+  var menuOutside = [$('#main'), $('footer'), $('.nav'), $('.btn-mail'), $('.wordmark'), $('.head-actions .sound'), $('#consent')];
   function setMenu(open) {
     menu.classList.toggle('open', open);
     burger.classList.toggle('open', open);
@@ -2305,6 +2332,73 @@
   else if (mql.addListener) { mql.addListener(applyMode); mobileQ.addListener(applyMode); }
 
   applyMode();
+})();
+</script>
+<script>
+/* Google Analytics 4 loads only after the visitor chooses Allow (basic consent mode).
+   The choice is kept in localStorage for 395 days; the privacy page reads and changes the same key. */
+(function () {
+  'use strict';
+  var GA_ID = 'G-X95NG3HKT8', KEY = 'analytics-consent', MAX_AGE = 395 * 864e5;
+  var bar = document.getElementById('consent'), reopen = document.getElementById('consentOpen');
+  if (!bar) return;
+  var loaded = false;
+  function read() {
+    try {
+      var v = (localStorage.getItem(KEY) || '').split(' ');
+      if ((v[0] === 'granted' || v[0] === 'denied') && Date.now() - Number(v[1]) < MAX_AGE) return v[0];
+    } catch (e) {}
+    return null;
+  }
+  function save(v) { try { localStorage.setItem(KEY, v + ' ' + Date.now()); } catch (e) {} }
+  function dropCookies() {
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (name.indexOf('_ga') !== 0) return;
+      document.cookie = name + '=; Max-Age=0; path=/';
+      document.cookie = name + '=; Max-Age=0; path=/; domain=.' + location.hostname;
+    });
+  }
+  function load() {
+    if (loaded) return;
+    loaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false, cookie_expires: 34128000 });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  }
+  function choose(v) {
+    save(v);
+    bar.hidden = true;
+    if (v === 'granted') { load(); return; }
+    if (loaded) {
+      window['ga-disable-' + GA_ID] = true;
+      window.gtag('consent', 'update', { analytics_storage: 'denied' });
+      dropCookies();
+      location.reload();
+      return;
+    }
+    dropCookies();
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-consent]');
+    if (b) choose(b.getAttribute('data-consent'));
+  });
+  if (reopen) {
+    reopen.hidden = false;
+    reopen.addEventListener('click', function () {
+      bar.hidden = false;
+      bar.querySelector('button').focus();
+    });
+  }
+  var choice = read();
+  if (choice === 'granted') load();
+  else if (choice === null) bar.hidden = false;
 })();
 </script>
 </body>

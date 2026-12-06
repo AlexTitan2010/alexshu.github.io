@@ -7,8 +7,7 @@
   <meta name="description" content="Privacy notice for alexshu.com, the personal portfolio of Alexandr Shulyakovskiy." />
   <meta name="robots" content="noindex, follow" />
   <link rel="canonical" href="https://alexshu.com/privacy/" />
-  <link rel="icon" href="/favicon.ico" sizes="32x32" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64" />
   <meta name="theme-color" content="#050510" />
   <style>
     /* self-hosted Manrope (SIL OFL 1.1, licence in /assets/fonts/): nothing is requested from third parties */
@@ -30,6 +29,13 @@
     strong { color: var(--text); font-weight: 600; }
     a { color: var(--gold); }
     .updated { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--hair); font-size: .85rem; }
+    code { font-size: .9em; color: var(--text); }
+    .choice { display: block; margin-top: 12px; }
+    .choice[hidden] { display: none; }
+    .choice b { color: var(--text); font-weight: 600; }
+    .choice button { margin: 10px 8px 0 0; padding: 9px 16px; border: 1px solid var(--hair); border-radius: 10px;
+      background: transparent; color: var(--text); font: 600 .85rem/1 'Manrope', system-ui, sans-serif; cursor: pointer; }
+    .choice button:hover, .choice button:focus-visible { border-color: var(--gold); color: var(--gold); }
   </style>
 </head>
 <body>
@@ -39,16 +45,33 @@
     <p>This is the personal portfolio of <strong>Alexandr Shulyakovskiy</strong>, Vilnius, Lithuania
       (<a href="mailto:al.shulyakovskiy@gmail.com">al.shulyakovskiy@gmail.com</a>).</p>
     <ul>
-      <li><strong>No cookies, no analytics, no tracking, no forms.</strong> The portfolio pages store nothing on your device:
-        the background music is off by default and your choice is not remembered between visits.</li>
+      <li><strong>Analytics, only if you allow it.</strong> The home page asks whether I may count your visit with
+        Google Analytics. Until you choose Allow, nothing is loaded from Google and no analytics cookie is set, and a
+        decline stays a decline. If you allow it, Google Analytics sets two cookies on this site (<code>_ga</code> and
+        <code>_ga_</code> followed by this site's Google Analytics ID), which expire 13 months after your last counted visit, and records the pages you open, the links and
+        files you click, the site or app that sent you, your browser and device, your language and your approximate
+        location (country and city), which it derives from your IP address without storing the address. I see totals
+        only: how many people visited, where they came from and what they read. Google signals, advertising features and
+        data sharing with Google are off, and the detailed event data is kept for 2 months.</li>
+      <li><strong>Who processes it.</strong> Google Ireland Limited processes the analytics data for me under the
+        <a href="https://business.safety.google/adsprocessorterms/" rel="noopener">Google Ads Data Processing Terms</a>;
+        the data may reach Google LLC in the United States under the EU-U.S. Data Privacy Framework. The legal basis is
+        your consent (Article 6(1)(a) GDPR), which you can withdraw at any time.</li>
+      <li><strong>Changing your choice.</strong> Use "Analytics choice" at the bottom of the home page or the buttons here.
+        Turning analytics off deletes its cookies from this site; it does not undo visits counted before.
+        <span class="choice" id="choice" hidden>Your choice now: <b id="choiceNow">not made yet</b>.<br />
+        <button type="button" data-consent="granted">Allow analytics</button><button type="button" data-consent="denied">Turn analytics off</button></span></li>
+      <li><strong>What your browser keeps.</strong> Your analytics choice, in local storage, for 395 days, so that the
+        question does not come back on every visit. Nothing else from the portfolio pages: the background music is off
+        by default and that choice is not remembered between visits. There are no forms and no ads.</li>
       <li><strong>The Lithuanian trainer</strong> at <a href="../lt/">alexshu.com/lt/</a> keeps your answers and your repetition
         schedule in your browser's local storage, so that you can continue later. They stay on your device and are not sent
         anywhere; the trainer's reset button erases them.</li>
       <li><strong>Hosting.</strong> The site is served by GitHub Pages. GitHub logs visitors' IP addresses for security
         purposes; I have no access to these logs. See the
         <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</li>
-      <li><strong>Fonts and music</strong> are served from this site. Your browser does not contact Google or other third
-        parties unless you follow a link.</li>
+      <li><strong>Fonts and music</strong> are served from this site. Apart from Google Analytics after you allow it, your
+        browser does not contact Google or other third parties unless you follow a link.</li>
       <li><strong>Links</strong> to YouTube and LinkedIn open those services; their own privacy terms apply there.</li>
       <li><strong>If you email me,</strong> I use your contact details and message only to reply and to follow up on what you
         wrote about, and I delete them when they are no longer needed, at the latest 12 months after our last contact,
@@ -59,5 +82,43 @@
     </ul>
     <p class="updated">Last updated: 6 December 2026</p>
   </main>
+<script>
+/* the analytics choice of the home page, read and changed here; the key and its format are those of index.html */
+(function () {
+  'use strict';
+  var KEY = 'analytics-consent', MAX_AGE = 395 * 864e5;
+  var box = document.getElementById('choice'), now = document.getElementById('choiceNow');
+  if (!box) return;
+  function read() {
+    try {
+      var v = (localStorage.getItem(KEY) || '').split(' ');
+      if ((v[0] === 'granted' || v[0] === 'denied') && Date.now() - Number(v[1]) < MAX_AGE) return v[0];
+    } catch (e) {}
+    return null;
+  }
+  function dropCookies() {
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (name.indexOf('_ga') !== 0) return;
+      document.cookie = name + '=; Max-Age=0; path=/';
+      document.cookie = name + '=; Max-Age=0; path=/; domain=.' + location.hostname;
+    });
+  }
+  function show() {
+    var c = read();
+    now.textContent = c === 'granted' ? 'allowed' : c === 'denied' ? 'turned off' : 'not made yet';
+  }
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-consent]');
+    if (!b) return;
+    var v = b.getAttribute('data-consent');
+    try { localStorage.setItem(KEY, v + ' ' + Date.now()); } catch (err) {}
+    if (v === 'denied') dropCookies();
+    show();
+  });
+  box.hidden = false;
+  show();
+})();
+</script>
 </body>
 </html>
