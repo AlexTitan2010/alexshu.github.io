@@ -40,7 +40,8 @@
     ok: SVG + 'stroke-width="2.2"><polyline points="4 12.5 9.5 18 20 6.5"/></svg>',
     bad: SVG + 'stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18"/></svg>',
     skip: SVG + 'stroke-width="2"><path d="M5 5l10 7-10 7z"/><path d="M19 5v14"/></svg>',
-    reset: SVG + 'stroke-width="2"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6L3 8"/><path d="M3 3.5V8h4.5"/></svg>'
+    reset: SVG + 'stroke-width="2"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6L3 8"/><path d="M3 3.5V8h4.5"/></svg>',
+    chev: SVG + 'stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>'
   };
   var ORBITS = '<svg viewBox="0 0 800 400" focusable="false">' +
     '<g fill="none" stroke="currentColor" stroke-width="1.2">' +
@@ -66,6 +67,7 @@
   var fromHome = false;
   var kept = false;
   var stale = false;
+  var unitOpen = Object.create(null);
   var hint = buildHintDialog();
   var confirmBox = buildConfirmDialog();
   var filePick = buildFilePick();
@@ -643,6 +645,53 @@
     ]);
   }
 
+  // A unit of several lessons folds into one header. The unit of the current lesson opens by
+  // default; a unit the learner opened or closed stays so while the page lives (unitOpen),
+  // through every redraw of home. A unit of one lesson stays a plain row: a tap starts it.
+  function unitBlock(g, i) {
+    var u = g.unit;
+    var m = /^(.+?) · (.+)$/.exec(g.title);
+    var code = m ? m[1] : '';
+    var name = m ? m[2] : g.title;
+    var open = g.title in unitOpen ? unitOpen[g.title] : u.current;
+    var id = 'unit-' + i;
+    var head = null;
+    var body = null;
+    var box = null;
+    if (g.rows.length === 1) return el('section', { class: 'unit single' }, [lessonRow(g.rows[0])]);
+    head = el('button', { class: 'unit-head', type: 'button', 'aria-expanded': open ? 'true' : 'false', 'aria-controls': id }, [
+      el('span', { class: 'code', text: code }),
+      el('span', { class: 'row-main' }, [
+        el('span', { class: 'unit-name', lang: langOf(name), text: name }),
+        u.bar ? barNode('row-bar', [['is-ok', u.bar.green], ['is-gold', u.bar.gold], [null, u.bar.rest]]) : null
+      ]),
+      el('span', { class: 'row-meta' }, [
+        el('span', null, [
+          el('span', { 'aria-hidden': 'true', text: u.count }),
+          el('span', { class: 'sr', text: u.sr })
+        ]),
+        u.mistakesText ? el('span', { class: 'row-mist', text: u.mistakesText }) : null
+      ]),
+      el('span', { class: 'chev', 'aria-hidden': 'true', html: ICONS.chev })
+    ]);
+    body = el('div', { class: 'unit-body', id: id, hidden: !open }, g.rows.map(lessonRow));
+    box = el('section', { class: 'unit' + (open ? ' open' : '') }, [el('h3', { class: 'unit-h' }, [head]), body]);
+    head.addEventListener('click', function () {
+      var now = head.getAttribute('aria-expanded') !== 'true';
+      unitOpen[g.title] = now;
+      head.setAttribute('aria-expanded', now ? 'true' : 'false');
+      box.classList.toggle('open', now);
+      body.hidden = !now;
+      body.classList.remove('opening');
+      if (now && !reducedMotion()) {
+        void body.offsetWidth;
+        body.classList.add('opening');
+      }
+    });
+    body.addEventListener('animationend', function () { body.classList.remove('opening'); });
+    return box;
+  }
+
   function home() {
     var data = null;
     var notice = flash;
@@ -672,9 +721,8 @@
     });
     if (data.today) app.appendChild(todayCard(data.today));
     if (data.mistakes || data.reset) app.appendChild(toolsRow(data));
-    data.groups.forEach(function (g) {
-      app.appendChild(el('section', { class: 'group' }, [el('h2', { text: g.title })].concat(g.rows.map(lessonRow))));
-    });
+    app.appendChild(el('div', { class: 'units' }, [el('h2', { class: 'units-title label', text: 'Уроки' })]
+      .concat(data.groups.map(unitBlock))));
     if (notice) app.focus({ preventScroll: true });
   }
 

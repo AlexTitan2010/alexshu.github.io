@@ -1015,6 +1015,45 @@
       };
     }
 
+    // A unit counts each task once: the review lessons (2D, 3E, 4E, 1.1D) hold the tasks of the
+    // other lessons of their unit, so the sum of the rows would count them twice.
+    function unitSummary(group) {
+      var seen = dict();
+      var total = 0;
+      var answered = 0;
+      var open = 0;
+      var green = 0;
+      var current = false;
+      group.tests.forEach(function (test) {
+        if (state.cur === test.id) current = true;
+        test.tasks.forEach(function (t) {
+          var r = null;
+          var e = null;
+          if (seen[t.key]) return;
+          seen[t.key] = true;
+          total++;
+          r = state.it[t.key];
+          if (!r) return;
+          e = state.sec[t.section.id];
+          answered++;
+          if (isOpen(r)) open++;
+          if (e && e[0] >= GREEN_LEVEL) green++;
+        });
+      });
+      return {
+        total: total,
+        answered: answered,
+        count: answered ? answered + ' из ' + total : String(total),
+        sr: answered
+          ? 'пройдено ' + answered + ' из ' + count(total, 'задания', 'заданий', 'заданий')
+          : count(total, 'задание', 'задания', 'заданий'),
+        mistakes: open,
+        mistakesText: open ? 'ошибок: ' + open : null,
+        bar: answered ? { green: green, gold: answered - green, rest: total - answered } : null,
+        current: current
+      };
+    }
+
     function todayCard(day) {
       var cur = curTest();
       var card = {
@@ -1081,6 +1120,7 @@
           return {
             title: g.title,
             subtitle: g.subtitle,
+            unit: unitSummary(g),
             rows: g.tests.map(function (t) { return row(t, first); })
           };
         })
