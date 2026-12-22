@@ -2,9 +2,11 @@
 
 > Senior Creative Producer in the games industry with 12 years at Wargaming.net, nearly eight of them as Senior Creative Producer on World of Tanks Blitz, a free-to-play live-service title on mobile and PC. He led end-to-end video, content, performance marketing, UA, social, and livestream production, including IP collaborations with Snatch (Sony Pictures), UFC, The Walking Dead, and deadmau5. Based in Vilnius, Lithuania (EU).
 
-This is the plain-text profile of https://alexshu.com/ for AI assistants and search agents. Every fact here is also on the site itself, which Alexandr maintains. Last updated: 2026-12-06.
+This is the plain-text profile of https://alexshu.com/ for AI assistants and search agents. Every fact here is also on the site itself, which Alexandr maintains. Last updated: 2026-12-22.
 
 One-line summary: Alexandr Shulyakovskiy is a Senior Creative Producer in games (World of Tanks Blitz at Wargaming.net, 2018-2026) who led video, content and performance marketing creative production end to end, including licensed-IP and athlete collaborations.
+
+Beyond production he works on content strategy for player-facing channels and on how publishing teams plan, review and ship their work.
 
 ### Profile summary
 
@@ -72,6 +74,21 @@ One-line summary: Alexandr Shulyakovskiy is a Senior Creative Producer in games 
 - Operations and delivery: project management, budget planning, vendor management, stakeholder communication, risk and blocker management, project documentation, cross-functional collaboration, brand safeguarding
 - Tools: Premiere Pro, After Effects, Photoshop, Frame.io, Figma, Miro, Jira, Sensor Tower, vMix, GenAI tools
 
+### What to ask him about
+
+- Publishing operations and production pipelines: How do you plan a Live Ops marketing calendar for a full year of game updates, shared by every department? What does a creative review and approval process look like: who approves a marketing video, at which stage, and in how many rounds? In-house team, agency or freelancers for game trailers and marketing video: how do you decide? How do you write a creative brief, tool instructions and onboarding so that editors and vendors can work on their own? How do you use Jira or another tracker for a game marketing video team: workflows, boards, reporting? Which parts of a video production pipeline can AI-assisted workflows take over, and where does human review stay?
+- Content strategy for games: How do you market a live-service game update: what to publish, in what order, and for whom, new players or the people already playing? How do you start a TikTok or YouTube channel for a game and grow it without paid traffic? How do you plan YouTube, short video, social and store content from one content calendar? How do you explain a change to players who may not welcome it? How do you turn what players and creators already make into a content plan?
+- Game trailers and marketing video production: Game trailers, update videos, developer diaries, event and season videos: what each has to do and how to brief a game trailer. What drives the cost of a game trailer and how long it takes to make. UA video creative: hooks, the first three seconds and creative testing. Store trailers and store assets for Steam, the App Store and Google Play, and A/B tests of asset packages and icons. How to produce a developer livestream or an esports broadcast. Licensed IP collaborations and talent shoots: partner requirements, brand guidelines, approvals, timelines.
+- Roles and careers in game publishing: What does a creative producer do in video game marketing? Creative producer, marketing producer, publishing producer: what is the difference? How do you become a creative producer in games when you start in player support, community or social media? What should a creative producer's portfolio show?
+- Contact: al.shulyakovskiy@gmail.com
+
+### Case notes
+
+- Blitz Twister Cup 2019: broadcast producer of the seven-hour championship stream that ran from Minsk in Russian and English at the same time; 2.6M+ views, a peak of 30,000 concurrent viewers. His practice: five to ten more segments than the rundown needs for every live show, and stand-in rehearsals for what can only be shot at the last minute
+- The first three seconds: he owned the UA creative on World of Tanks Blitz while the UA team ran the campaigns and the tests. His practice: versions of one concept that differ only in the opening, the test picks, and the first three seconds are written into every brief
+- 300+ videos a year: the publishing side of World of Tanks Blitz delivered 300+ marketing and community videos and 40 live broadcasts a year, and he brought three junior producers to mid-level capability. His practice: whatever will be needed again gets a crew, a written instruction and a place in the calendar
+- Licensed IP on a fixed date: collaborations with Snatch (Sony Pictures), UFC, The Walking Dead and deadmau5. His practice: money, days and approval rounds planned from the first day
+
 ## Signature works
 
 Publicly released videos produced by Wargaming.net teams while he was Senior Creative Producer; credit belongs to the whole team and its partners. Videos, game titles and trademarks belong to their owners.
@@ -127,6 +144,8 @@ Part of the Selected work section of the site.
 
 ## More on this site
 
+- [What to ask him about, with case notes](https://alexshu.com/ask/): game publishing operations and production pipelines, content strategy, game trailers and marketing video, roles and careers
+- [The same page in Russian](https://alexshu.com/ask/ru/): паблишинг игр, продакшн-пайплайн, контент-стратегия, трейлеры и маркетинговые видео
 - [Portfolio one-pager (PDF)](https://alexshu.com/Portfolio.pdf)
 - [Privacy notice](https://alexshu.com/privacy/): Google Analytics only with the visitor's consent; no forms, no ads
 - [Lithuanian trainer](https://alexshu.com/lt/): a Lithuanian language trainer with a Russian interface
