@@ -8,7 +8,7 @@ window.LT_DATA.push({
    "id": "u1-frazes",
    "title": "Susipažinkime — знакомство",
    "subtitle": "1A · Приветствия, вежливые ответы.",
-   "rule": "<div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Фраза</th><th>Ответ</th></tr><tr><td>Ačiū! — спасибо</td><td>Nėra už ką. — не за что</td></tr><tr><td>Atsiprašau! — извините</td><td>Nieko tokio. — ничего страшного</td></tr><tr><td>Malonu susipažinti. — приятно познакомиться</td><td>Man taip pat. / Ir man. — мне тоже</td></tr><tr><td>Geros dienos! — хорошего дня</td><td>Jums (tau) taip pat. — вам (тебе) тоже</td></tr><tr><td>Kaip sekasi? — как дела?</td><td>Puikiai. Gerai. Neblogai. Šiaip sau.</td></tr></table></div><p>Приветствие зависит от того, к кому обращаемся: <i lang=\"lt\">Sveikas</i> — к мужчине, <i lang=\"lt\">Sveika</i> — к женщине, <i lang=\"lt\">Sveiki</i> — к нескольким людям или на «вы», <i lang=\"lt\">Sveikos</i> — к нескольким женщинам. <i lang=\"lt\">Labas</i> не меняется и подходит всем, но это неофициально.</p><p>По времени суток: <i lang=\"lt\">Labas rytas</i>, <i lang=\"lt\">Laba diena</i>, <i lang=\"lt\">Labas vakaras</i>, на ночь — <i lang=\"lt\">Labanakt</i>.</p><p>Пожелания — в родительном падеже: <i lang=\"lt\">Geros dienos! Gero vakaro! Gero savaitgalio! Sėkmės!</i></p>",
+   "rule": "<div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Фраза</th><th>Ответ</th></tr><tr><td>Ačiū! — спасибо</td><td>Nėra už ką. — не за что</td></tr><tr><td>Atsiprašau! — извините</td><td>Nieko tokio. — ничего страшного</td></tr><tr><td>Malonu susipažinti. — приятно познакомиться</td><td>Man taip pat. / Ir man. — мне тоже</td></tr><tr><td>Geros dienos! — хорошего дня</td><td>Jums (tau) taip pat. — вам (тебе) тоже</td></tr><tr><td>Kaip sekasi? — как дела?</td><td>Puikiai. Gerai. Neblogai. Šiaip sau.</td></tr></table></div><p>Приветствие зависит от того, к кому обращаемся: <i lang=\"lt\">Sveikas</i> — к мужчине, <i lang=\"lt\">Sveika</i> — к женщине, <i lang=\"lt\">Sveiki</i> — к нескольким людям или на «вы», <i lang=\"lt\">Sveikos</i> — к нескольким женщинам. <i lang=\"lt\">Labas</i> не меняется и подходит всем, но это неофициально.</p><p>По времени суток: <i lang=\"lt\">Labas rytas</i>, <i lang=\"lt\">Laba diena</i>, <i lang=\"lt\">Labas vakaras</i>, на ночь — <i lang=\"lt\">Labanakt</i>.</p><p>Пожелания — в родительном падеже: <i lang=\"lt\">Geros dienos! Gero vakaro! Gero savaitgalio! Sėkmės!</i></p><p><i lang=\"lt\">Žinoma!</i> — конечно (так отвечают «да» на просьбу). <i lang=\"lt\">Rimtai?</i> — серьёзно? (удивление). Когда человек представился, отвечают <i lang=\"lt\">Malonu.</i> — приятно. После <i lang=\"lt\">Kaip sekasi?</i> задают встречный вопрос: <i lang=\"lt\">Gerai, o jums?</i> — на «вы», <i lang=\"lt\">Gerai, o tau?</i> — на «ты».</p>",
    "items": [
     {
      "q": "Ačiū! — ___",
@@ -278,6 +278,78 @@ window.LT_DATA.push({
        "очень хорошо"
       ]
      ]
+    },
+    {
+     "q": "Atsiprašau, prašom pakartoti. — ___!",
+     "options": [
+      "Žinoma",
+      "Sveikinu",
+      "Nėra už ką"
+     ],
+     "answer": "Žinoma",
+     "tr": "Извините, повторите, пожалуйста. — Конечно!",
+     "note": "Žinoma! — конечно: так отвечают «да» на просьбу.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Man patinka pirmadienis. — ___?",
+     "options": [
+      "Rimtai",
+      "Sėkmės",
+      "Kaip sekasi"
+     ],
+     "answer": "Rimtai",
+     "tr": "Мне нравится понедельник. — Серьёзно?",
+     "note": "Rimtai? — серьёзно? Так удивляются тому, что услышали.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Laba diena, pone Jonai! Kaip sekasi? — Laba diena, ponia Lina! ___",
+     "options": [
+      "Ačiū, gerai. O jums?",
+      "Ačiū, gerai. O tau?",
+      "Ačiū, gerai. O jūsų?"
+     ],
+     "answer": "Ačiū, gerai. O jums?",
+     "tr": "Добрый день, господин Йонас! Как дела? — Добрый день, госпожа Лина! Спасибо, хорошо. А у вас?",
+     "note": "Laba diena, pone, ponia — разговор на «вы»: o jums? (kam sekasi? — jums, не jūsų).",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Labas, Rūta! Kaip sekasi? — Labas, Mantai! ___",
+     "options": [
+      "Puikiai. O tau?",
+      "Puikiai. O jums?",
+      "Puikiai. O tavo?"
+     ],
+     "answer": "Puikiai. O tau?",
+     "tr": "Привет, Рута! Как дела? — Привет, Мантас! Отлично. А у тебя?",
+     "note": "Labas и имена — разговор на «ты»: o tau? (kam sekasi? — tau, не tavo).",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Sveiki! Aš esu Lukas, jūsų naujas kolega. — ___",
+     "options": [
+      "Malonu.",
+      "Ir man.",
+      "Nėra už ką."
+     ],
+     "answer": "Malonu.",
+     "tr": "Здравствуйте! Я Лукас, ваш новый коллега. — Очень приятно.",
+     "note": "Когда человек представился, отвечают Malonu. А Ir man. — ответ на Malonu.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Mūsų naujas vadovas yra mano draugas. — ___?",
+     "options": [
+      "Rimtai",
+      "Žinoma",
+      "Į sveikatą"
+     ],
+     "answer": "Rimtai",
+     "tr": "Наш новый руководитель — мой друг. — Серьёзно?",
+     "note": "Неожиданная новость — Rimtai? А Žinoma! (конечно) — ответ на просьбу.",
+     "prompt": "Что ответить?"
     }
    ]
   },
@@ -285,7 +357,7 @@ window.LT_DATA.push({
    "id": "u1-skaiciai",
    "title": "Skaičiai ir dienos — числа и дни",
    "subtitle": "1A · 0–20, дни недели.",
-   "rule": "<div class=\"table-wrap\"><table lang=\"lt\"><tr><td>0 nulis</td><td>5 penki, penkios</td><td>10 dešimt</td><td>15 penkiolika</td></tr><tr><td>1 vienas, viena</td><td>6 šeši, šešios</td><td>11 vienuolika</td><td>16 šešiolika</td></tr><tr><td>2 du, dvi</td><td>7 septyni, septynios</td><td>12 dvylika</td><td>17 septyniolika</td></tr><tr><td>3 trys</td><td>8 aštuoni, aštuonios</td><td>13 trylika</td><td>18 aštuoniolika</td></tr><tr><td>4 keturi, keturios</td><td>9 devyni, devynios</td><td>14 keturiolika</td><td>19 devyniolika</td></tr></table></div><p>Числа 1–9 (кроме 3) имеют женскую форму: <i lang=\"lt\">du telefonai, dvi kėdės</i>. 20 — <i lang=\"lt\">dvidešimt</i>.</p><p>Дни недели: <i lang=\"lt\">pirmadienis, antradienis, trečiadienis, ketvirtadienis, penktadienis, šeštadienis, sekmadienis</i>. Выходные — <i lang=\"lt\">savaitgalis</i>. Вопрос: <i lang=\"lt\">Kuri (kokia) šiandien diena?</i></p>",
+   "rule": "<div class=\"table-wrap\"><table lang=\"lt\"><tr><td>0 nulis</td><td>5 penki, penkios</td><td>10 dešimt</td><td>15 penkiolika</td></tr><tr><td>1 vienas, viena</td><td>6 šeši, šešios</td><td>11 vienuolika</td><td>16 šešiolika</td></tr><tr><td>2 du, dvi</td><td>7 septyni, septynios</td><td>12 dvylika</td><td>17 septyniolika</td></tr><tr><td>3 trys</td><td>8 aštuoni, aštuonios</td><td>13 trylika</td><td>18 aštuoniolika</td></tr><tr><td>4 keturi, keturios</td><td>9 devyni, devynios</td><td>14 keturiolika</td><td>19 devyniolika</td></tr></table></div><p>Числа 1–9 (кроме 3) имеют женскую форму: <i lang=\"lt\">du telefonai, dvi kėdės</i>. 20 — <i lang=\"lt\">dvidešimt</i>.</p><p>Дни недели: <i lang=\"lt\">pirmadienis, antradienis, trečiadienis, ketvirtadienis, penktadienis, šeštadienis, sekmadienis</i>. Выходные — <i lang=\"lt\">savaitgalis</i>. Вопрос: <i lang=\"lt\">Kuri (kokia) šiandien diena?</i></p><p>В календаре дни сокращают: <i lang=\"lt\">Pr, A, T, K, Pn, Š, S</i>. Осторожно: <i lang=\"lt\">Pn</i> — это <i lang=\"lt\">penktadienis</i> (пятница), а понедельник — <i lang=\"lt\">Pr</i>; <i lang=\"lt\">S</i> — это <i lang=\"lt\">sekmadienis</i> (воскресенье), а суббота — <i lang=\"lt\">Š</i>.</p>",
    "items": [
     {
      "type": "match",
@@ -603,6 +675,86 @@ window.LT_DATA.push({
      ],
      "answer": "diena",
      "tr": "Какой сегодня день?"
+    },
+    {
+     "q": "Šiandien pirmadienis, rytoj ___.",
+     "options": [
+      "antradienis",
+      "trečiadienis",
+      "sekmadienis"
+     ],
+     "answer": "antradienis",
+     "tr": "Сегодня понедельник, завтра вторник."
+    },
+    {
+     "q": "Šiandien trečiadienis, rytoj ___.",
+     "options": [
+      "ketvirtadienis",
+      "antradienis",
+      "penktadienis"
+     ],
+     "answer": "ketvirtadienis",
+     "tr": "Сегодня среда, завтра четверг."
+    },
+    {
+     "q": "Penkta savaitės diena — ___.",
+     "options": [
+      "penktadienis",
+      "ketvirtadienis",
+      "šeštadienis"
+     ],
+     "answer": "penktadienis",
+     "tr": "Пятый день недели — пятница.",
+     "note": "penkta diena — пятый день: penktadienis."
+    },
+    {
+     "type": "match",
+     "pairs": [
+      [
+       "Pr",
+       "pirmadienis"
+      ],
+      [
+       "A",
+       "antradienis"
+      ],
+      [
+       "T",
+       "trečiadienis"
+      ],
+      [
+       "K",
+       "ketvirtadienis"
+      ],
+      [
+       "Pn",
+       "penktadienis"
+      ]
+     ],
+     "prompt": "Дни в календаре",
+     "rightLang": "lt"
+    },
+    {
+     "q": "Pn — ___",
+     "options": [
+      "penktadienis",
+      "pirmadienis",
+      "sekmadienis"
+     ],
+     "answer": "penktadienis",
+     "note": "Pn — penktadienis, пятница. Не путай с русским «Пн»: понедельник — Pr.",
+     "prompt": "Какой это день в календаре?"
+    },
+    {
+     "q": "S — ___",
+     "options": [
+      "sekmadienis",
+      "šeštadienis",
+      "savaitgalis"
+     ],
+     "answer": "sekmadienis",
+     "note": "S — sekmadienis, воскресенье. Суббота — Š (šeštadienis).",
+     "prompt": "Какой это день в календаре?"
     }
    ]
   },
@@ -1108,7 +1260,7 @@ window.LT_DATA.push({
    "id": "u1-miestas",
    "title": "Miestas — что есть в городе",
    "subtitle": "1B · Места и услуги.",
-   "rule": "<div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Тема</th><th>Слова</th></tr><tr><td>Жильё</td><td>daugiabutis, namas, kotedžas, bendrabutis, viešbutis</td></tr><tr><td>Еда</td><td>kavinė, restoranas, picerija, kepyklėlė</td></tr><tr><td>Развлечения</td><td>kino teatras, teatras, muziejus, biblioteka</td></tr><tr><td>Природа</td><td>parkas, miškas, ežeras, upė, jūra, tiltas</td></tr><tr><td>Помощь</td><td>ligoninė, vaistinė, policija, greitoji pagalba</td></tr><tr><td>Улица</td><td>gatvė, aikštė, šviesoforas, sankryža, pėsčiųjų perėja, stotelė</td></tr><tr><td>Услуги</td><td>bankas, paštas, paštomatas, degalinė, kirpykla, autoservisas</td></tr></table></div>",
+   "rule": "<div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Тема</th><th>Слова</th></tr><tr><td>Жильё</td><td>daugiabutis, namas, kotedžas, bendrabutis, viešbutis</td></tr><tr><td>Еда</td><td>kavinė, restoranas, picerija, kepyklėlė</td></tr><tr><td>Развлечения</td><td>kino teatras, teatras, muziejus, biblioteka</td></tr><tr><td>Природа</td><td>parkas, miškas, ežeras, upė, jūra, tiltas</td></tr><tr><td>Помощь</td><td>ligoninė, vaistinė, policija, greitoji pagalba</td></tr><tr><td>Улица</td><td>gatvė, aikštė, šviesoforas, sankryža, pėsčiųjų perėja, stotelė</td></tr><tr><td>Услуги</td><td>bankas, paštas, paštomatas, degalinė, kirpykla, autoservisas</td></tr></table></div><p>Ещё одно место в городе: <i lang=\"lt\">bažnyčia</i> — церковь, костёл. <i lang=\"lt\">Čia žmonės meldžiasi</i> — здесь люди молятся. <i lang=\"lt\">Gamta</i> — природа.</p>",
    "items": [
     {
      "type": "match",
@@ -1374,6 +1526,93 @@ window.LT_DATA.push({
      ],
      "answer": "daugiabutis",
      "tr": "Большой дом, где живёт много людей, — это многоквартирный дом."
+    },
+    {
+     "type": "match",
+     "pairs": [
+      [
+       "bažnyčia",
+       "церковь, костёл"
+      ],
+      [
+       "miškas",
+       "лес"
+      ],
+      [
+       "picerija",
+       "пиццерия"
+      ],
+      [
+       "kotedžas",
+       "коттедж"
+      ],
+      [
+       "kirpykla",
+       "парикмахерская"
+      ]
+     ]
+    },
+    {
+     "q": "Čia žmonės meldžiasi. Tai ___.",
+     "options": [
+      "bažnyčia",
+      "biblioteka",
+      "kirpykla"
+     ],
+     "answer": "bažnyčia",
+     "tr": "Здесь люди молятся. Это церковь."
+    },
+    {
+     "q": "Kas netinka? Čia galima pavalgyti:",
+     "options": [
+      "kavinė",
+      "picerija",
+      "restoranas",
+      "paštas"
+     ],
+     "answer": "paštas",
+     "tr": "Что не подходит? Здесь можно поесть:",
+     "note": "Paštas — почта. В кафе, пиццерии и ресторане едят.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Čia galima gyventi:",
+     "options": [
+      "namas",
+      "daugiabutis",
+      "bendrabutis",
+      "turgus"
+     ],
+     "answer": "turgus",
+     "tr": "Что не подходит? Здесь можно жить:",
+     "note": "Turgus — рынок. Namas, daugiabutis и bendrabutis — жильё.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Miestas Lietuvoje:",
+     "options": [
+      "Vilnius",
+      "Kaunas",
+      "Panevėžys",
+      "Paryžius"
+     ],
+     "answer": "Paryžius",
+     "tr": "Что не подходит? Город в Литве:",
+     "note": "Paryžius — Париж, столица Франции. Vilnius, Kaunas и Panevėžys — города Литвы.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Gamta:",
+     "options": [
+      "miškas",
+      "ežeras",
+      "upė",
+      "aikštė"
+     ],
+     "answer": "aikštė",
+     "tr": "Что не подходит? Природа:",
+     "note": "Aikštė — площадь, место в городе. Лес, озеро и река — природа.",
+     "prompt": "Лишнее слово"
     }
    ]
   },
@@ -2224,6 +2463,160 @@ window.LT_DATA.push({
      ],
      "answer": "yra",
      "tr": "Они дома?"
+    },
+    {
+     "q": "___ esi labai geras draugas.",
+     "options": [
+      "Tu",
+      "Jūs",
+      "Jis"
+     ],
+     "answer": "Tu",
+     "tr": "Ты очень хороший друг.",
+     "note": "esi — форма для tu: tu esi."
+    },
+    {
+     "q": "Dabar ___ esame muziejuje.",
+     "options": [
+      "mes",
+      "jūs",
+      "jie"
+     ],
+     "answer": "mes",
+     "tr": "Сейчас мы в музее.",
+     "note": "esame — форма для mes: mes esame."
+    },
+    {
+     "q": "Kur ___ esate? Mes esame kavinėje.",
+     "options": [
+      "jūs",
+      "mes",
+      "jie"
+     ],
+     "answer": "jūs",
+     "tr": "Где вы? Мы в кафе.",
+     "note": "esate — форма для jūs: jūs esate."
+    },
+    {
+     "q": "___ dar nesu namie.",
+     "options": [
+      "Aš",
+      "Tu",
+      "Jis"
+     ],
+     "answer": "Aš",
+     "tr": "Я ещё не дома.",
+     "note": "nesu — отрицание от esu: aš nesu."
+    },
+    {
+     "q": "Atsiprašau, ___ nekalbu angliškai.",
+     "options": [
+      "aš",
+      "tu",
+      "mes"
+     ],
+     "answer": "aš",
+     "tr": "Извините, я не говорю по-английски.",
+     "note": "nekalbu: окончание -u — это aš."
+    },
+    {
+     "q": "Ar ___ yra jūsų nauja kolegė?",
+     "options": [
+      "ji",
+      "jis",
+      "jos"
+     ],
+     "answer": "ji",
+     "tr": "Она ваша новая коллега?",
+     "note": "kolegė (на -ė) — женщина, одна: ji."
+    },
+    {
+     "q": "___ yra naujas darbuotojas.",
+     "options": [
+      "Jis",
+      "Ji",
+      "Jos"
+     ],
+     "answer": "Jis",
+     "tr": "Он новый сотрудник.",
+     "note": "darbuotojas (на -as) — мужчина, один: jis."
+    },
+    {
+     "q": "___ yra broliai.",
+     "options": [
+      "Jie",
+      "Jos",
+      "Jis"
+     ],
+     "answer": "Jie",
+     "tr": "Они братья.",
+     "note": "broliai — мужчины, их несколько: jie."
+    },
+    {
+     "q": "Jonas dabar ___ banke.",
+     "options": [
+      "yra",
+      "esu",
+      "esate"
+     ],
+     "answer": "yra",
+     "tr": "Йонас сейчас в банке.",
+     "note": "būti → yra. Jonas — это jis: jis yra."
+    },
+    {
+     "q": "Mano telefonas ___ ant stalo.",
+     "options": [
+      "yra",
+      "esu",
+      "esi"
+     ],
+     "answer": "yra",
+     "tr": "Мой телефон на столе.",
+     "note": "būti → yra. Подлежащее — telefonas (jis), а не «я»."
+    },
+    {
+     "q": "Mūsų biblioteka ___ labai graži.",
+     "options": [
+      "yra",
+      "esame",
+      "esi"
+     ],
+     "answer": "yra",
+     "tr": "Наша библиотека очень красивая.",
+     "note": "būti → yra. Подлежащее — biblioteka (ji), а не «мы»."
+    },
+    {
+     "q": "Jo tėvai dabar ___ Kaune.",
+     "options": [
+      "yra",
+      "esate",
+      "esame"
+     ],
+     "answer": "yra",
+     "tr": "Его родители сейчас в Каунасе.",
+     "note": "būti → yra. Tėvai — это jie: jie yra."
+    },
+    {
+     "q": "Jos ___ geros studentės.",
+     "options": [
+      "yra",
+      "esate",
+      "esi"
+     ],
+     "answer": "yra",
+     "tr": "Они хорошие студентки.",
+     "note": "būti → yra. Для jis, ji, jie и jos форма одна."
+    },
+    {
+     "q": "Aš ir Rokas ___ programuotojai.",
+     "options": [
+      "esame",
+      "esu",
+      "yra"
+     ],
+     "answer": "esame",
+     "tr": "Мы с Рокасом — программисты.",
+     "note": "būti → esame. Aš ir Rokas — это mes."
     }
    ]
   },
@@ -3022,6 +3415,94 @@ window.LT_DATA.push({
      "answer": "bet",
      "tr": "Он говорит не только по-английски, но и по-немецки.",
      "note": "ne tik …, bet ir …"
+    },
+    {
+     "q": "___ čia vaistinė? — Šioje gatvėje.",
+     "options": [
+      "Kur",
+      "Ar",
+      "Kokia"
+     ],
+     "answer": "Kur",
+     "tr": "Где здесь аптека? — На этой улице.",
+     "note": "В ответе — место (šioje gatvėje), значит вопрос Kur?"
+    },
+    {
+     "q": "___ čia vaistinė? — Ne, čia kavinė.",
+     "options": [
+      "Ar",
+      "Kur",
+      "Kokia"
+     ],
+     "answer": "Ar",
+     "tr": "Здесь аптека? — Нет, здесь кафе.",
+     "note": "Ответ «Ne, …» — это вопрос «да или нет», он начинается с Ar."
+    },
+    {
+     "q": "___ gyvena tavo sesuo? — Trakuose.",
+     "options": [
+      "Kur",
+      "Ar",
+      "Iš kur"
+     ],
+     "answer": "Kur",
+     "tr": "Где живёт твоя сестра? — В Тракае.",
+     "note": "Trakuose — где? — Kur. Iš kur? — откуда: iš Trakų."
+    },
+    {
+     "q": "___ ta moteris? — Mūsų nauja kolegė.",
+     "options": [
+      "Kas",
+      "Ar",
+      "Kur"
+     ],
+     "answer": "Kas",
+     "tr": "Кто эта женщина? — Наша новая коллега.",
+     "note": "О человеке — кто это? — Kas?"
+    },
+    {
+     "q": "___ Lietuvos sostinė? — Vilnius.",
+     "options": [
+      "Kokia",
+      "Koks",
+      "Ar"
+     ],
+     "answer": "Kokia",
+     "tr": "Какая столица у Литвы? — Вильнюс.",
+     "note": "sostinė — женского рода: Kokia sostinė?"
+    },
+    {
+     "q": "___ tai jų namas? — Taip, jie gyvena čia.",
+     "options": [
+      "Ar",
+      "Kas",
+      "Koks"
+     ],
+     "answer": "Ar",
+     "tr": "Это их дом? — Да, они здесь живут.",
+     "note": "Ответ «Taip» — вопрос начинается с Ar."
+    },
+    {
+     "q": "___ jie iš Estijos? — Ne, iš Danijos.",
+     "options": [
+      "Ar",
+      "Iš kur",
+      "Kur"
+     ],
+     "answer": "Ar",
+     "tr": "Они из Эстонии? — Нет, из Дании.",
+     "note": "Страна уже названа в вопросе, ответ «Ne, …» — значит Ar."
+    },
+    {
+     "q": "___ Marta ispanė? — Ne, ji prancūzė.",
+     "options": [
+      "Ar",
+      "Kas",
+      "Kur"
+     ],
+     "answer": "Ar",
+     "tr": "Марта испанка? — Нет, она француженка.",
+     "note": "Вопрос «да или нет» начинается с Ar."
     }
    ]
   },

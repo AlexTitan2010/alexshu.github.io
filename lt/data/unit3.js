@@ -317,6 +317,19 @@ window.LT_DATA.push({
      "answer": "vandenį",
      "tr": "Каждый месяц мы вносим плату за воду.",
      "note": "mokestis už ką? — винительный: vanduo → vandenį. Mokestį — тоже винительный: mokame ką?"
+    },
+    {
+     "q": "Kas netinka? Namo dalys:",
+     "options": [
+      "stogas",
+      "balkonas",
+      "holas",
+      "ežeras"
+     ],
+     "answer": "ežeras",
+     "tr": "Что не подходит? Части дома:",
+     "note": "Ežeras — озеро: это не часть дома. Stogas (крыша), balkonas и holas (холл) — части дома.",
+     "prompt": "Лишнее слово"
     }
    ]
   },
@@ -626,6 +639,124 @@ window.LT_DATA.push({
      "answer": "lempos",
      "tr": "В кабинете у нас ещё нет лампы.",
      "note": "neturėti ko? — родительный: lempa → lempos. По-русски тоже «нет лампы»."
+    },
+    {
+     "q": "Kas netinka? Baldai:",
+     "options": [
+      "lova",
+      "komoda",
+      "sofa",
+      "siena"
+     ],
+     "answer": "siena",
+     "tr": "Что не подходит? Мебель:",
+     "note": "Siena — стена: часть дома, а не мебель. Lova, komoda и sofa — baldai.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Virtuvėje:",
+     "options": [
+      "virdulys",
+      "skrudintuvas",
+      "gartraukis",
+      "čiužinys"
+     ],
+     "answer": "čiužinys",
+     "tr": "Что не подходит? На кухне:",
+     "note": "Čiužinys — матрас: он в спальне, на кровати. Virdulys, skrudintuvas и gartraukis — на кухне.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Vonioje:",
+     "options": [
+      "dušas",
+      "praustuvas",
+      "veidrodis",
+      "fotelis"
+     ],
+     "answer": "fotelis",
+     "tr": "Что не подходит? В ванной:",
+     "note": "Fotelis — кресло: оно стоит в гостиной. Dušas, praustuvas и veidrodis — в ванной.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Buitinė technika:",
+     "options": [
+      "orkaitė",
+      "viryklė",
+      "indaplovė",
+      "spintelė"
+     ],
+     "answer": "spintelė",
+     "tr": "Что не подходит? Бытовая техника:",
+     "note": "Spintelė — шкафчик: это мебель. Orkaitė, viryklė и indaplovė — buitinė technika.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Mūsų svetainėje yra sofa ir ___.",
+     "options": [
+      "fotelis",
+      "fotelį",
+      "fotelio"
+     ],
+     "answer": "fotelis",
+     "tr": "В нашей гостиной есть диван и кресло.",
+     "note": "Yra kas? — именительный: fotelis. Fotelio — родительный, он нужен после nėra."
+    },
+    {
+     "q": "Miegamajame yra lova ir naktinis ___.",
+     "options": [
+      "staliukas",
+      "staliuką",
+      "staliuko"
+     ],
+     "answer": "staliukas",
+     "tr": "В спальне есть кровать и прикроватная тумбочка.",
+     "note": "Yra kas? — именительный: naktinis staliukas. После nėra было бы naktinio staliuko."
+    },
+    {
+     "q": "Mūsų bendrabučio kambaryje nėra ___.",
+     "options": [
+      "šaldytuvas",
+      "šaldytuvą",
+      "šaldytuvo"
+     ],
+     "answer": "šaldytuvo",
+     "tr": "В нашей комнате в общежитии нет холодильника.",
+     "note": "šaldytuvas → šaldytuvo. Nėra ko? — родительный: -as → -o."
+    },
+    {
+     "q": "Butas geras, bet mes neturime ___.",
+     "options": [
+      "balkonas",
+      "balkoną",
+      "balkono"
+     ],
+     "answer": "balkono",
+     "tr": "Квартира хорошая, но балкона у нас нет.",
+     "note": "balkonas → balkono. Neturėti ko? — родительный: turime balkoną, но neturime balkono."
+    },
+    {
+     "q": "Svetainėje turime didelį ___.",
+     "options": [
+      "stalas",
+      "stalą",
+      "stalo"
+     ],
+     "answer": "stalą",
+     "tr": "В гостиной у нас большой стол.",
+     "note": "stalas → stalą. Turėti ką? — винительный; didelį — тоже винительный."
+    },
+    {
+     "q": "Naujame bute dar nėra lovos, yra tik ___.",
+     "options": [
+      "čiužinys",
+      "čiužinį",
+      "čiužinio"
+     ],
+     "answer": "čiužinys",
+     "tr": "В новой квартире ещё нет кровати, есть только матрас.",
+     "note": "Nėra ko? — lovos (родительный), а yra kas? — čiužinys (именительный)."
     }
    ]
   },
@@ -912,6 +1043,109 @@ window.LT_DATA.push({
      "answer": "didelėse",
      "tr": "В ресторанах повара работают на больших кухнях.",
      "note": "Virtuvėse — ж. р., мн. ч.: didelės → didelėse."
+    },
+    {
+     "q": "Mano kolegos dirba ___ biuruose.",
+     "options": [
+      "erdviuose",
+      "erdviose",
+      "erdviame"
+     ],
+     "answer": "erdviuose",
+     "tr": "Мои коллеги работают в просторных офисах.",
+     "note": "erdvus → erdviuose. Biuruose — м. р., мн. ч.: -us → -iuose, с мягким i."
+    },
+    {
+     "q": "Vilniuje turistai gyvena ___ viešbučiuose.",
+     "options": [
+      "geruose",
+      "gerose",
+      "gerame"
+     ],
+     "answer": "geruose",
+     "tr": "В Вильнюсе туристы живут в хороших гостиницах.",
+     "note": "geras → geruose. Viešbučiuose — м. р., мн. ч.: -as → -uose."
+    },
+    {
+     "q": "Vaikai žaidžia ___ gatvėse.",
+     "options": [
+      "tyliose",
+      "tyliuose",
+      "tylioje"
+     ],
+     "answer": "tyliose",
+     "tr": "Дети играют на тихих улицах.",
+     "note": "tyli → tyliose. Gatvėse — ж. р., мн. ч.: -i → -iose."
+    },
+    {
+     "q": "Rūta ir Lina dirba naujose ___.",
+     "options": [
+      "parduotuvėse",
+      "parduotuvėje",
+      "parduotuvės"
+     ],
+     "answer": "parduotuvėse",
+     "tr": "Рута и Лина работают в новых магазинах.",
+     "note": "parduotuvė → parduotuvėse. Naujose — местный падеж мн. ч., значит и существительное в нём: -ė → -ėse."
+    },
+    {
+     "q": "šiltas butas → ___",
+     "options": [
+      "šiltame bute",
+      "šiltame butame",
+      "šiltas butame"
+     ],
+     "answer": "šiltame bute",
+     "tr": "тёплая квартира → в тёплой квартире",
+     "note": "šiltas butas → šiltame bute. У прилагательного -ame, у существительного -e: окончания разные.",
+     "prompt": "Где? Местный падеж"
+    },
+    {
+     "q": "sena virtuvė → ___",
+     "options": [
+      "senoje virtuvėje",
+      "senoje virtuvoje",
+      "sena virtuvėje"
+     ],
+     "answer": "senoje virtuvėje",
+     "tr": "старая кухня → на старой кухне",
+     "note": "sena virtuvė → senoje virtuvėje. У каждого слова окончание своего типа: -a → -oje, -ė → -ėje.",
+     "prompt": "Где? Местный падеж"
+    },
+    {
+     "q": "dideli miestai → ___",
+     "options": [
+      "dideliuose miestuose",
+      "dideliuose miestiuose",
+      "dideli miestiuose"
+     ],
+     "answer": "dideliuose miestuose",
+     "tr": "большие города → в больших городах",
+     "note": "dideli miestai → dideliuose miestuose. У didelis перед окончанием мягкое i, у miestas его нет: -uose.",
+     "prompt": "Где? Местный падеж"
+    },
+    {
+     "q": "jaukios kavinės → ___",
+     "options": [
+      "jaukiose kavinėse",
+      "jaukiose kaviniose",
+      "jaukios kavinėse"
+     ],
+     "answer": "jaukiose kavinėse",
+     "tr": "уютные кафе → в уютных кафе",
+     "note": "jaukios kavinės → jaukiose kavinėse. Меняются оба слова: -ios → -iose, -ės → -ėse.",
+     "prompt": "Где? Местный падеж"
+    },
+    {
+     "q": "šviesi — ___",
+     "options": [
+      "tamsi",
+      "tamsus",
+      "švari"
+     ],
+     "answer": "tamsi",
+     "note": "Šviesus, šviesi — светлый; tamsus, tamsi — тёмный. Женский род: šviesi — tamsi. Švari — чистая.",
+     "prompt": "Антоним того же рода"
     }
    ]
   },
@@ -1922,6 +2156,122 @@ window.LT_DATA.push({
      "answer": "odinė",
      "tr": "Диван из кожи — это кожаный диван.",
      "note": "oda → odinis, женский род odinė: sofa — женского рода."
+    },
+    {
+     "q": "mažas — ___",
+     "options": [
+      "didelis",
+      "didelė",
+      "plonas"
+     ],
+     "answer": "didelis",
+     "note": "Mažas, maža — маленький; didelis, didelė — большой. Мужской род: mažas — didelis. Plonas — тонкий.",
+     "prompt": "Антоним того же рода"
+    },
+    {
+     "q": "geras — ___",
+     "options": [
+      "blogas",
+      "bloga",
+      "sunkus"
+     ],
+     "answer": "blogas",
+     "note": "Geras, gera — хороший; blogas, bloga — плохой. Мужской род: geras — blogas. Sunkus — тяжёлый.",
+     "prompt": "Антоним того же рода"
+    },
+    {
+     "q": "keturkampė — ___",
+     "options": [
+      "apvali",
+      "talpi",
+      "talpus"
+     ],
+     "answer": "apvali",
+     "note": "Keturkampis, keturkampė — четырёхугольный; apvalus, apvali — круглый. Женский род: keturkampė — apvali. Talpus, talpi — вместительный.",
+     "prompt": "Антоним того же рода"
+    },
+    {
+     "q": "nauja — ___",
+     "options": [
+      "sena",
+      "senas",
+      "stora"
+     ],
+     "answer": "sena",
+     "note": "Naujas, nauja — новый; senas, sena — старый. Женский род: nauja — sena. Stora — толстая.",
+     "prompt": "Антоним того же рода"
+    },
+    {
+     "q": "plona — ___",
+     "options": [
+      "stora",
+      "trumpa",
+      "lengva"
+     ],
+     "answer": "stora",
+     "note": "Plonas, plona — тонкий; storas, stora — толстый. Женский род: plona — stora. Trumpa — короткая, lengva — лёгкая.",
+     "prompt": "Антоним того же рода"
+    },
+    {
+     "q": "aukšta — ___",
+     "options": [
+      "žema",
+      "ilga",
+      "ilgas"
+     ],
+     "answer": "žema",
+     "note": "Aukštas, aukšta — высокий; žemas, žema — низкий. Ilgas, ilga — длинный: это не антоним.",
+     "prompt": "Антоним того же рода"
+    },
+    {
+     "q": "balta — ___",
+     "options": [
+      "juoda",
+      "juodas",
+      "pilka"
+     ],
+     "answer": "juoda",
+     "note": "Baltas, balta — белый; juodas, juoda — чёрный. Женский род: balta — juoda. Pilka — серая.",
+     "prompt": "Антоним того же рода"
+    },
+    {
+     "q": "Kas netinka? Spalva:",
+     "options": [
+      "mėlynas",
+      "raudonas",
+      "pilkas",
+      "kietas"
+     ],
+     "answer": "kietas",
+     "tr": "Что не подходит? Цвет:",
+     "note": "Kietas — твёрдый: это качество, а не цвет. Mėlynas — синий, raudonas — красный, pilkas — серый.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Dydis:",
+     "options": [
+      "žemas",
+      "trumpas",
+      "storas",
+      "rudas"
+     ],
+     "answer": "rudas",
+     "tr": "Что не подходит? Размер:",
+     "note": "Rudas — коричневый: это цвет. Žemas (низкий), trumpas (короткий) и storas (толстый) говорят о размере.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Medžiaga:",
+     "options": [
+      "auksinis",
+      "medinis",
+      "odinis",
+      "naktinis"
+     ],
+     "answer": "naktinis",
+     "tr": "Что не подходит? Материал:",
+     "note": "Naktinis — ночной (от naktis): суффикс -inis бывает не только у материалов. Auksinis — золотой, medinis — деревянный, odinis — кожаный.",
+     "prompt": "Лишнее слово"
     }
    ]
   },
@@ -3505,7 +3855,7 @@ window.LT_DATA.push({
    "id": "u3-atrodo",
    "title": "Man atrodo, kad… — мнение и просьбы",
    "subtitle": "3C · Мнение и согласие, глаголы урока, uždaryk и uždarykite, galima и negalima.",
-   "rule": "<p><b>Мнение.</b> <i lang=\"lt\">Man atrodo, kad…</i> — мне кажется, что…; <i lang=\"lt\">Aš galvoju, kad…</i> — я думаю, что… В ответ: <i lang=\"lt\">Sutinku</i> (согласен) или <i lang=\"lt\">Nesutinku</i>. <i lang=\"lt\">Kaip nuostabu!</i> — как прекрасно! <i lang=\"lt\">Ką reiškia…?</i> — что значит…?</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Глагол</th><th>Что после него</th><th>Пример</th></tr><tr><td>bandyti</td><td>инфинитив</td><td>bandau atidaryti</td></tr><tr><td>klausti</td><td>ko?</td><td>klausiu kaimyno</td></tr><tr><td>paskambinti</td><td>kam?</td><td>paskambink mamai</td></tr><tr><td>patarti</td><td>kam?</td><td>patariu draugui</td></tr><tr><td>mokėti</td><td>už ką? kuo?</td><td>moku už butą kortele</td></tr><tr><td>kainuoti</td><td>kiek?</td><td>kiek kainuoja?</td></tr></table></div><p>Ещё глаголы урока: <i lang=\"lt\">siūlyti</i> — предлагать, <i lang=\"lt\">vėluoti</i> — опаздывать, <i lang=\"lt\">apžiūrėti</i> — осмотреть.</p><p><b>Просьба</b> — повелительное наклонение, как в 2B: <i lang=\"lt\">uždaryk – uždarykite</i>, <i lang=\"lt\">atidaryk – atidarykite</i>, <i lang=\"lt\">užrakink – užrakinkite</i>, <i lang=\"lt\">atrakink – atrakinkite</i>, <i lang=\"lt\">sumokėk – sumokėkite</i>. Форма на <i lang=\"lt\">-kite</i> — на «вы», после <i lang=\"lt\">Pone…</i> и когда людей несколько. Пары: <i lang=\"lt\">at-</i> открывает, <i lang=\"lt\">už-</i> закрывает; <i lang=\"lt\">rakinti</i> — ключом.</p><p><i lang=\"lt\">galima</i> + инфинитив — можно, <i lang=\"lt\">negalima</i> — нельзя: <i lang=\"lt\">Čia negalima parkuotis</i> — здесь нельзя парковаться.</p><p>Ловушка: «спросить у кого» — по-литовски без предлога, <i lang=\"lt\">klausti</i> + родительный: <i lang=\"lt\">klausiu kaimyno</i>. А «заплатить за квартиру» — <i lang=\"lt\">už</i> + винительный: <i lang=\"lt\">už butą</i>; «картой» — творительный, как в русском: <i lang=\"lt\">kortele</i>.</p>",
+   "rule": "<p><b>Мнение.</b> <i lang=\"lt\">Man atrodo, kad…</i> — мне кажется, что…; <i lang=\"lt\">Aš galvoju, kad…</i> — я думаю, что… В ответ: <i lang=\"lt\">Sutinku</i> (согласен) или <i lang=\"lt\">Nesutinku</i>. <i lang=\"lt\">Kaip nuostabu!</i> — как прекрасно! <i lang=\"lt\">Ką reiškia…?</i> — что значит…?</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Глагол</th><th>Что после него</th><th>Пример</th></tr><tr><td>bandyti</td><td>инфинитив</td><td>bandau atidaryti</td></tr><tr><td>klausti</td><td>ko?</td><td>klausiu kaimyno</td></tr><tr><td>paskambinti</td><td>kam?</td><td>paskambink mamai</td></tr><tr><td>patarti</td><td>kam?</td><td>patariu draugui</td></tr><tr><td>mokėti</td><td>už ką? kuo?</td><td>moku už butą kortele</td></tr><tr><td>kainuoti</td><td>kiek?</td><td>kiek kainuoja?</td></tr></table></div><p>Ещё глаголы урока: <i lang=\"lt\">siūlyti</i> — предлагать, <i lang=\"lt\">vėluoti</i> — опаздывать, <i lang=\"lt\">apžiūrėti</i> — осмотреть.</p><p><b>Просьба</b> — повелительное наклонение, как в 2B: <i lang=\"lt\">uždaryk – uždarykite</i>, <i lang=\"lt\">atidaryk – atidarykite</i>, <i lang=\"lt\">užrakink – užrakinkite</i>, <i lang=\"lt\">atrakink – atrakinkite</i>, <i lang=\"lt\">sumokėk – sumokėkite</i>. Форма на <i lang=\"lt\">-kite</i> — на «вы», после <i lang=\"lt\">Pone…</i> и когда людей несколько. Пары: <i lang=\"lt\">at-</i> открывает, <i lang=\"lt\">už-</i> закрывает; <i lang=\"lt\">rakinti</i> — ключом.</p><p><i lang=\"lt\">galima</i> + инфинитив — можно, <i lang=\"lt\">negalima</i> — нельзя: <i lang=\"lt\">Čia negalima parkuotis</i> — здесь нельзя парковаться.</p><p>Ловушка: «спросить у кого» — по-литовски без предлога, <i lang=\"lt\">klausti</i> + родительный: <i lang=\"lt\">klausiu kaimyno</i>. А «заплатить за квартиру» — <i lang=\"lt\">už</i> + винительный: <i lang=\"lt\">už butą</i>; «картой» — творительный, как в русском: <i lang=\"lt\">kortele</i>.</p><p><i lang=\"lt\">Jis sako, kad…</i> — он говорит, что… (<i lang=\"lt\">sakyti, sako, sakė</i> — говорить, сказать).</p>",
    "items": [
     {
      "type": "match",
@@ -3729,6 +4079,72 @@ window.LT_DATA.push({
      "answer": "negalima",
      "tr": "Здесь можно фотографировать? — Нет, здесь нельзя фотографировать.",
      "note": "galima — можно, negalima — нельзя; после них инфинитив."
+    },
+    {
+     "q": "Aš dažnai ___ apie nuosavą namą.",
+     "options": [
+      "galvoju",
+      "galvoja",
+      "galvojame"
+     ],
+     "answer": "galvoju",
+     "tr": "Я часто думаю о собственном доме.",
+     "note": "galvoti → galvoju. Galvoti, galvoja, galvojo: aš galvoju. Apie ką? — apie namą."
+    },
+    {
+     "q": "Mano tėvai ___, kad šis kilimas per tamsus.",
+     "options": [
+      "galvoja",
+      "galvoju",
+      "galvojate"
+     ],
+     "answer": "galvoja",
+     "tr": "Мои родители думают, что этот ковёр слишком тёмный.",
+     "note": "galvoti → galvoja. У «он, она, они» одна форма: tėvai (jie) galvoja."
+    },
+    {
+     "q": "Aš visada ___ už internetą kortele.",
+     "options": [
+      "moku",
+      "moka",
+      "mokame"
+     ],
+     "answer": "moku",
+     "tr": "Я всегда плачу за интернет картой.",
+     "note": "mokėti → moku. Mokėti, moka, mokėjo: aš moku. Už ką? — už internetą; kuo? — kortele."
+    },
+    {
+     "q": "Ieva sako, kad kaimynai ___ už elektrą.",
+     "options": [
+      "nemoka",
+      "nemoku",
+      "nemokame"
+     ],
+     "answer": "nemoka",
+     "tr": "Иева говорит, что соседи не платят за электричество.",
+     "note": "nemokėti → nemoka. Kaimynai (jie) nemoka; ne- пишется слитно. Sako, kad… — говорит, что…"
+    },
+    {
+     "q": "Mes ___ į darbą, nes gyvename netoli biuro.",
+     "options": [
+      "nevėluojame",
+      "nevėluoju",
+      "nevėluoja"
+     ],
+     "answer": "nevėluojame",
+     "tr": "Мы не опаздываем на работу, потому что живём недалеко от офиса.",
+     "note": "nevėluoti → nevėluojame. Vėluoti, vėluoja, vėlavo: mes vėluojame; ne- пишется слитно."
+    },
+    {
+     "q": "Ką tu ___ pirkti — sofą ar du fotelius?",
+     "options": [
+      "siūlai",
+      "siūlau",
+      "siūlote"
+     ],
+     "answer": "siūlai",
+     "tr": "Что ты предлагаешь купить — диван или два кресла?",
+     "note": "siūlyti → siūlai. Siūlyti, siūlo, siūlė: aš siūlau, tu siūlai, jis siūlo."
     }
    ]
   },
@@ -4759,6 +5175,78 @@ window.LT_DATA.push({
      "answer": "Kokiame",
      "tr": "В каком районе квартира? — В центре, недалеко от парка.",
      "note": "rajonas — мужской род: kur? — kokiame rajone. Kokioje — для женского рода, kokiu — творительный."
+    },
+    {
+     "q": "Skambinu pagal skelbimą. Koks adresas? — ___",
+     "options": [
+      "Katino gatvė 12, antras aukštas.",
+      "Du kambariai, virtuvė ir vonia.",
+      "480 eurų per mėnesį ir užstatas."
+     ],
+     "answer": "Katino gatvė 12, antras aukštas.",
+     "tr": "Звоню по объявлению. Какой адрес? — Улица Катино, 12, второй этаж.",
+     "note": "Koks adresas? — где квартира: улица и номер дома. Два других ответа — о комнатах и о цене.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "O kiek kambarių bute? — ___",
+     "options": [
+      "Trys: svetainė ir du miegamieji.",
+      "Trečiame aukšte, be lifto.",
+      "Trisdešimt kvadratinių metrų."
+     ],
+     "answer": "Trys: svetainė ir du miegamieji.",
+     "tr": "А сколько в квартире комнат? — Три: гостиная и две спальни.",
+     "note": "Kiek kambarių? — в ответе число комнат. Два других ответа — на вопросы Kelintame aukšte? и Koks plotas?",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Ar bute yra indaplovė? — ___",
+     "options": [
+      "Taip, yra, ji stovi virtuvėje.",
+      "Taip, yra, jis stovi virtuvėje.",
+      "Ne, lifto name nėra."
+     ],
+     "answer": "Taip, yra, ji stovi virtuvėje.",
+     "tr": "В квартире есть посудомоечная машина? — Да, есть, стоит на кухне.",
+     "note": "Indaplovė — женского рода, поэтому ji (она), а не jis. Ne, lifto name nėra — ответ на вопрос о лифте.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Ar bute yra sandėliukas? — ___",
+     "options": [
+      "Ne, sandėliuko nėra.",
+      "Ne, sandėliukas nėra.",
+      "Ne, užstato nėra."
+     ],
+     "answer": "Ne, sandėliuko nėra.",
+     "tr": "В квартире есть кладовка? — Нет, кладовки нет.",
+     "note": "Nėra ko? — родительный: sandėliukas → sandėliuko, как Ne, lifto nėra. Užstatas — залог: это ответ на другой вопрос.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Ar virtuvėje yra viryklė? — ___",
+     "options": [
+      "Ne, yra tik mikrobangų krosnelė.",
+      "Ne, yra tik vienas miegamasis.",
+      "Ne, yra tik laiptai."
+     ],
+     "answer": "Ne, yra tik mikrobangų krosnelė.",
+     "tr": "На кухне есть плита? — Нет, есть только микроволновая печь.",
+     "note": "Viryklė — плита; вместо неё на кухне только mikrobangų krosnelė. Miegamasis — ответ о комнатах, laiptai — о лифте.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "___ — Taip, yra, kieme. Ten stovi mūsų automobilis.",
+     "options": [
+      "Ar prie namo yra garažas?",
+      "Ar name yra liftas?",
+      "Ar svetainėje yra židinys?"
+     ],
+     "answer": "Ar prie namo yra garažas?",
+     "tr": "Возле дома есть гараж? — Да, есть, во дворе. Там стоит наша машина.",
+     "note": "Garažas — гараж: он во дворе, и в нём стоит машина. Liftas — в доме, židinys (камин) — в гостиной.",
+     "prompt": "О чём спросили?"
     }
    ]
   },

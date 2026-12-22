@@ -8,7 +8,7 @@ window.LT_DATA.push({
    "id": "u4-laisvalaikis",
    "title": "Ką veiki laisvalaikiu? — свободное время",
    "subtitle": "4A · Чем заняться: спорт, природа, дом, гости — bėgioti, grybauti, tinginiauti.",
-   "rule": "<p><i lang=\"lt\">Ką veiki laisvalaikiu?</i> — чем занимаешься в свободное время? (<i lang=\"lt\">laisvalaikis → laisvalaikiu</i>, творительный.) Ответ: <i lang=\"lt\">Laisvalaikiu mėgstu …</i> или <i lang=\"lt\">Man patinka …</i> + инфинитив: <i lang=\"lt\">mėgstu bėgioti</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Lietuviškai</th><th>По-русски</th></tr><tr><td>bėgioti, plaukioti, slidinėti, važinėti dviračiu, sportuoti</td><td>бегать, плавать, кататься на лыжах, на велосипеде, заниматься спортом</td></tr><tr><td>grybauti, uogauti, žvejoti, keliauti, eiti į žygį</td><td>собирать грибы, ягоды, ловить рыбу, путешествовать, идти в поход</td></tr><tr><td>miegoti, skaityti, rašyti poeziją, tinginiauti, nieko nedaryti, naršyti internete, ruošti valgį</td><td>спать, читать, писать стихи, бездельничать, ничего не делать, сидеть в интернете, готовить еду</td></tr><tr><td>eiti į svečius, eiti pasivaikščioti, eiti apsipirkti, fotografuoti, filmuoti</td><td>идти в гости, погулять, за покупками, фотографировать, снимать видео</td></tr></table></div><p>Как «бежать — бегать»: <i lang=\"lt\">bėgti — bėgioti, plaukti — plaukioti, važiuoti — važinėti, eiti — vaikščioti</i>. Формы на <i lang=\"lt\">-ioti, -inėti</i> — занятие, без определённого направления.</p><p><i lang=\"lt\">-auti</i> от существительного: <i lang=\"lt\">grybas → grybauti</i>, <i lang=\"lt\">uoga → uogauti</i>.</p><p>Ловушки: «кататься на велосипеде» — <i lang=\"lt\">važinėti dviračiu</i> (творительный, без предлога); «сидеть в интернете» — <i lang=\"lt\">naršyti internete</i>.</p><p>Примеры: <i lang=\"lt\">Vasarą uogaujame miške. Laisvalaikiu mėgstu žvejoti.</i></p>",
+   "rule": "<p><i lang=\"lt\">Ką veiki laisvalaikiu?</i> — чем занимаешься в свободное время? (<i lang=\"lt\">laisvalaikis → laisvalaikiu</i>, творительный.) Ответ: <i lang=\"lt\">Laisvalaikiu mėgstu …</i> или <i lang=\"lt\">Man patinka …</i> + инфинитив: <i lang=\"lt\">mėgstu bėgioti</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Lietuviškai</th><th>По-русски</th></tr><tr><td>bėgioti, plaukioti, slidinėti, važinėti dviračiu, sportuoti</td><td>бегать, плавать, кататься на лыжах, на велосипеде, заниматься спортом</td></tr><tr><td>grybauti, uogauti, žvejoti, keliauti, eiti į žygį</td><td>собирать грибы, ягоды, ловить рыбу, путешествовать, идти в поход</td></tr><tr><td>miegoti, skaityti, rašyti poeziją, tinginiauti, nieko nedaryti, naršyti internete, ruošti valgį</td><td>спать, читать, писать стихи, бездельничать, ничего не делать, сидеть в интернете, готовить еду</td></tr><tr><td>eiti į svečius, eiti pasivaikščioti, eiti apsipirkti, fotografuoti, filmuoti</td><td>идти в гости, погулять, за покупками, фотографировать, снимать видео</td></tr></table></div><p>Как «бежать — бегать»: <i lang=\"lt\">bėgti — bėgioti, plaukti — plaukioti, važiuoti — važinėti, eiti — vaikščioti</i>. Формы на <i lang=\"lt\">-ioti, -inėti</i> — занятие, без определённого направления.</p><p><i lang=\"lt\">-auti</i> от существительного: <i lang=\"lt\">grybas → grybauti</i>, <i lang=\"lt\">uoga → uogauti</i>.</p><p>Ловушки: «кататься на велосипеде» — <i lang=\"lt\">važinėti dviračiu</i> (творительный, без предлога); «сидеть в интернете» — <i lang=\"lt\">naršyti internete</i>.</p><p>Примеры: <i lang=\"lt\">Vasarą uogaujame miške. Laisvalaikiu mėgstu žvejoti.</i></p><p>Что читаем: <i lang=\"lt\">spauda</i> — пресса (<i lang=\"lt\">laikraščiai, žurnalai</i> — газеты, журналы); <i lang=\"lt\">naujienos</i> — новости (мн. ч.); <i lang=\"lt\">reklama</i> — реклама. <i lang=\"lt\">Skaitau žurnalus ir naujienas internete.</i> <i lang=\"lt\">Vaikščioti po miestą</i> — гулять по городу, <i lang=\"lt\">keliauti po Europą</i> — путешествовать по Европе: <i lang=\"lt\">po</i> + винительный.</p>",
    "items": [
     {
      "type": "match",
@@ -240,6 +240,80 @@ window.LT_DATA.push({
      "answer": "tinginiauja",
      "tr": "В субботу Грета ничего не делает — бездельничает весь день.",
      "note": "tinginiauti → tinginiauja, как keliauti → keliauja. Keliauja (путешествует) и sportuoja (занимается спортом) противоречат «nieko nedaro»."
+    },
+    {
+     "type": "match",
+     "pairs": [
+      [
+       "spauda",
+       "пресса"
+      ],
+      [
+       "žurnalas",
+       "журнал"
+      ],
+      [
+       "naujienos",
+       "новости"
+      ],
+      [
+       "reklama",
+       "реклама"
+      ],
+      [
+       "knyga",
+       "книга"
+      ]
+     ],
+     "prompt": "Что читаем"
+    },
+    {
+     "q": "Kas netinka? Skaitome:",
+     "options": [
+      "laišką",
+      "žurnalą",
+      "knygą",
+      "muziką"
+     ],
+     "answer": "muziką",
+     "tr": "Что не подходит? Читаем:",
+     "note": "Muzikos klausome, а не читаем. Skaitome laišką, žurnalą, knygą.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Internete galima:",
+     "options": [
+      "naršyti",
+      "skaityti",
+      "apsipirkti",
+      "žvejoti"
+     ],
+     "answer": "žvejoti",
+     "tr": "Что не подходит? В интернете можно:",
+     "note": "Žvejoti — ловить рыбу: это на озере, а не в интернете. Internete galima naršyti, skaityti naujienas, apsipirkti.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Vasarą norime ___ po Italiją traukiniu.",
+     "options": [
+      "keliauti",
+      "vaikščioti",
+      "bėgioti"
+     ],
+     "answer": "keliauti",
+     "tr": "Летом мы хотим путешествовать по Италии на поезде.",
+     "note": "keliauti po + винительный — путешествовать по стране: po Italiją. Vaikščioti (гулять пешком) и bėgioti (бегать) с traukiniu не сочетаются."
+    },
+    {
+     "q": "Aš niekada nebėgioju, tik ramiai ___ po sodą.",
+     "options": [
+      "vaikščioju",
+      "bėgioju",
+      "keliauju"
+     ],
+     "answer": "vaikščioju",
+     "tr": "Я никогда не бегаю, только спокойно гуляю по саду.",
+     "note": "vaikščioti → vaikščioju: vaikščioti po + винительный — гулять по (саду, парку). Bėgioju противоречит «niekada nebėgioju», а keliauti — о поездках: keliauti po Lietuvą."
     }
    ]
   },
@@ -247,7 +321,7 @@ window.LT_DATA.push({
    "id": "u4-paroda",
    "title": "Paroda, teatras, gamta — куда пойти",
    "subtitle": "4A · Выставка, театр и кино, зал и ряд, природа; надписи в музее и театре.",
-   "rule": "<p>Куда пойти: <i lang=\"lt\">į muziejų, į parodą</i> (выставка: <i lang=\"lt\">paveikslai, skulptūros, fotografijos</i>), <i lang=\"lt\">į teatrą</i> (<i lang=\"lt\">spektaklis, opera, baletas</i>), <i lang=\"lt\">į kiną</i> (<i lang=\"lt\">kinas</i> = <i lang=\"lt\">kino teatras</i>; там идёт <i lang=\"lt\">filmas</i>), <i lang=\"lt\">į koncertą</i>.</p><p>В театре и кино: <i lang=\"lt\">kasa</i> — касса (там покупают <i lang=\"lt\">bilietus</i>), <i lang=\"lt\">salė</i> — зал, <i lang=\"lt\">eilė</i> — ряд, <i lang=\"lt\">vieta</i> — место. На билете: <i lang=\"lt\">salė 2, eilė 5, vieta 14</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Надпись</th><th>По-русски</th></tr><tr><td>ĮĖJIMAS / IŠĖJIMAS</td><td>вход / выход</td></tr><tr><td>ĮĖJIMO NĖRA</td><td>входа нет</td></tr><tr><td>ĮĖJIMAS NEMOKAMAS</td><td>вход бесплатный</td></tr><tr><td>BAGAŽO SAUGYKLA</td><td>камера хранения</td></tr><tr><td>FOTOGRAFUOTI DRAUDŽIAMA</td><td>фотографировать запрещено</td></tr><tr><td>NESIREMTI</td><td>не прислоняться</td></tr><tr><td>PRAŠOM NELIESTI EKSPONATŲ</td><td>просьба не трогать экспонаты</td></tr></table></div><p>В надписях знакомая грамматика: <i lang=\"lt\">nėra</i> и отрицание + родительный — <i lang=\"lt\">įėjimo nėra, neliesti eksponatų</i> (2A).</p><p><i lang=\"lt\">Gamta</i> — природа (<i lang=\"lt\">gamtoje</i> — на природе): <i lang=\"lt\">upė, ežeras, jūra, miškas</i>; <i lang=\"lt\">kalnas</i> (м. р.) — гора, <i lang=\"lt\">kalva</i> (ж. р.) — холм, <i lang=\"lt\">takas</i> (м. р.) — тропа: род не как в русском.</p><p>Ловушки: <i lang=\"lt\">paroda</i> — выставка (не «порода» и не «парад»); <i lang=\"lt\">kinas</i> — и кино, и кинотеатр; <i lang=\"lt\">skulptorius, skulptorė</i> — человек, <i lang=\"lt\">skulptūra</i> — его работа.</p>",
+   "rule": "<p>Куда пойти: <i lang=\"lt\">į muziejų, į parodą</i> (выставка: <i lang=\"lt\">paveikslai, skulptūros, fotografijos</i>), <i lang=\"lt\">į teatrą</i> (<i lang=\"lt\">spektaklis, opera, baletas</i>), <i lang=\"lt\">į kiną</i> (<i lang=\"lt\">kinas</i> = <i lang=\"lt\">kino teatras</i>; там идёт <i lang=\"lt\">filmas</i>), <i lang=\"lt\">į koncertą</i>.</p><p>В театре и кино: <i lang=\"lt\">kasa</i> — касса (там покупают <i lang=\"lt\">bilietus</i>), <i lang=\"lt\">salė</i> — зал, <i lang=\"lt\">eilė</i> — ряд, <i lang=\"lt\">vieta</i> — место. На билете: <i lang=\"lt\">salė 2, eilė 5, vieta 14</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Надпись</th><th>По-русски</th></tr><tr><td>ĮĖJIMAS / IŠĖJIMAS</td><td>вход / выход</td></tr><tr><td>ĮĖJIMO NĖRA</td><td>входа нет</td></tr><tr><td>ĮĖJIMAS NEMOKAMAS</td><td>вход бесплатный</td></tr><tr><td>BAGAŽO SAUGYKLA</td><td>камера хранения</td></tr><tr><td>FOTOGRAFUOTI DRAUDŽIAMA</td><td>фотографировать запрещено</td></tr><tr><td>NESIREMTI</td><td>не прислоняться</td></tr><tr><td>PRAŠOM NELIESTI EKSPONATŲ</td><td>просьба не трогать экспонаты</td></tr></table></div><p>В надписях знакомая грамматика: <i lang=\"lt\">nėra</i> и отрицание + родительный — <i lang=\"lt\">įėjimo nėra, neliesti eksponatų</i> (2A).</p><p><i lang=\"lt\">Gamta</i> — природа (<i lang=\"lt\">gamtoje</i> — на природе): <i lang=\"lt\">upė, ežeras, jūra, miškas</i>; <i lang=\"lt\">kalnas</i> (м. р.) — гора, <i lang=\"lt\">kalva</i> (ж. р.) — холм, <i lang=\"lt\">takas</i> (м. р.) — тропа: род не как в русском.</p><p>Ловушки: <i lang=\"lt\">paroda</i> — выставка (не «порода» и не «парад»); <i lang=\"lt\">kinas</i> — и кино, и кинотеатр; <i lang=\"lt\">skulptorius, skulptorė</i> — человек, <i lang=\"lt\">skulptūra</i> — его работа.</p><p>Мероприятия: <i lang=\"lt\">renginys</i> — мероприятие (мн. ч. <i lang=\"lt\">renginiai</i>); <i lang=\"lt\">festivalis</i> — фестиваль, <i lang=\"lt\">mugė</i> — ярмарка, <i lang=\"lt\">čempionatas</i> — чемпионат.</p>",
    "items": [
     {
      "type": "match",
@@ -478,6 +552,56 @@ window.LT_DATA.push({
      "answer": "gamtoje",
      "tr": "В выходные я люблю бывать на природе, далеко от города.",
      "note": "gamta → gamtoje: «на природе» — местный падеж без предлога. Senamiestyje, centre — в городе, а не «далеко от города»."
+    },
+    {
+     "type": "match",
+     "pairs": [
+      [
+       "renginys",
+       "мероприятие"
+      ],
+      [
+       "mugė",
+       "ярмарка"
+      ],
+      [
+       "čempionatas",
+       "чемпионат"
+      ],
+      [
+       "opera",
+       "опера"
+      ],
+      [
+       "baletas",
+       "балет"
+      ]
+     ],
+     "prompt": "Куда пойти"
+    },
+    {
+     "q": "Kas netinka? Renginiai:",
+     "options": [
+      "festivalis",
+      "spektaklis",
+      "paroda",
+      "kasa"
+     ],
+     "answer": "kasa",
+     "tr": "Что не подходит? Мероприятия:",
+     "note": "Kasa — касса: там покупают билеты, это не мероприятие. Festivalis, spektaklis и paroda — renginiai.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Į ___ einame ne žiūrėti, o pirkti.",
+     "options": [
+      "mugę",
+      "kiną",
+      "spektaklį"
+     ],
+     "answer": "mugę",
+     "tr": "На ярмарку мы идём не смотреть, а покупать.",
+     "note": "mugė → mugę: į + винительный. Mugė — ярмарка: туда идут покупать. В кино (į kiną) и на спектакль (į spektaklį) идут смотреть."
     }
    ]
   },
@@ -677,6 +801,63 @@ window.LT_DATA.push({
      "answer": "gitara",
      "tr": "Йонас не играет на гитаре, только на пианино.",
      "note": "groti kuo? — творительный (gitara пишется как именительный), и после отрицания он не меняется: negroja gitara, groja pianinu."
+    },
+    {
+     "q": "Sekmadieniais mes su kaimynais ___ tenisą.",
+     "options": [
+      "žaidžiame",
+      "grojame",
+      "klausome"
+     ],
+     "answer": "žaidžiame",
+     "tr": "По воскресеньям мы с соседями играем в теннис.",
+     "note": "žaisti → žaidžiame: žaisti ką? — tenisą, futbolą. Groti — только на инструменте (groti gitara), klausyti — слушать (muzikos)."
+    },
+    {
+     "q": "Lukas mokosi muzikos mokykloje: jis ___ pianinu.",
+     "options": [
+      "groja",
+      "žaidžia",
+      "klauso"
+     ],
+     "answer": "groja",
+     "tr": "Лукас учится в музыкальной школе: он играет на пианино.",
+     "note": "groti → groja: на инструменте — groti kuo? (pianinu, gitara). Žaisti — в игру (žaisti tenisą, šachmatais); klausyti требует родительного (muzikos)."
+    },
+    {
+     "q": "Vakarais man patinka ___ senus filmus.",
+     "options": [
+      "žiūrėti",
+      "žiūriu",
+      "klausyti"
+     ],
+     "answer": "žiūrėti",
+     "tr": "По вечерам мне нравится смотреть старые фильмы.",
+     "note": "žiūrėti ką? — filmus; после man patinka — инфинитив, а не žiūriu. Klausyti требует родительного: klausyti muzikos."
+    },
+    {
+     "q": "Kai bėgioju parke, mėgstu ___ muzikos.",
+     "options": [
+      "klausyti",
+      "klausau",
+      "žiūrėti"
+     ],
+     "answer": "klausyti",
+     "tr": "Когда я бегаю в парке, я люблю слушать музыку.",
+     "note": "klausyti ko? — muzikos (родительный); после mėgstu — инфинитив, а не klausau. Žiūrėti требует винительного: žiūrėti filmą."
+    },
+    {
+     "q": "Kas netinka? Sportas:",
+     "options": [
+      "futbolas",
+      "tenisas",
+      "boulingas",
+      "smuikas"
+     ],
+     "answer": "smuikas",
+     "tr": "Что не подходит? Спорт:",
+     "note": "Smuikas — скрипка, музыкальный инструмент: groti smuiku. Futbolas, tenisas и boulingas — спорт: žaisti futbolą, tenisą, boulingą.",
+     "prompt": "Лишнее слово"
     }
    ]
   },
@@ -921,6 +1102,78 @@ window.LT_DATA.push({
      "answer": "skrenda",
      "tr": "Смотри, над городом летит самолёт!",
      "note": "skristi – skrenda — лететь. Plaukia — плывёт (laivas), bėga — бежит (žmogus)."
+    },
+    {
+     "q": "Kur taip skubi? — ___",
+     "options": [
+      "Į paskaitą.",
+      "Paskaitoje.",
+      "Po paskaitos."
+     ],
+     "answer": "Į paskaitą.",
+     "tr": "Куда ты так спешишь? — На лекцию.",
+     "note": "skubėti — куда? — į + винительный: paskaita → į paskaitą. Paskaitoje — где?, po paskaitos — когда? (после лекции).",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Kur dabar yra tavo brolis? — ___",
+     "options": [
+      "Darbe.",
+      "Į darbą.",
+      "Po darbo."
+     ],
+     "answer": "Darbe.",
+     "tr": "Где сейчас твой брат? — На работе.",
+     "note": "yra — где? — местный падеж: darbas → darbe. Į darbą — куда?, po darbo — когда? (после работы).",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Kur jūs vaikščiojate sekmadieniais? — ___",
+     "options": [
+      "Po miestą.",
+      "Po pietų.",
+      "Taip, kartais."
+     ],
+     "answer": "Po miestą.",
+     "tr": "Где вы гуляете по воскресеньям? — По городу.",
+     "note": "vaikščioti po + винительный — гулять по: po miestą. Po pietų (родительный) — «после обеда», ответ на Kada?; Taip — ответ на вопрос с ar.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Atsiprašau, ar kasa dešinėje? — ___",
+     "options": [
+      "Taip, dešinėje, prie įėjimo.",
+      "Taip, su drauge, šeštadienį.",
+      "Ne, ačiū, bilietą jau turiu."
+     ],
+     "answer": "Taip, dešinėje, prie įėjimo.",
+     "tr": "Извините, касса справа? — Да, справа, у входа.",
+     "note": "Ar kasa dešinėje? — спрашивают, где касса: dešinėje — справа, prie įėjimo — у входа. Su drauge, šeštadienį — с кем и когда, а Ne, ačiū — ответ на предложение.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Ar stotis toli nuo viešbučio? — ___",
+     "options": [
+      "Ne, netoli.",
+      "Ne, iš stoties.",
+      "Taip, po pietų."
+     ],
+     "answer": "Ne, netoli.",
+     "tr": "Вокзал далеко от гостиницы? — Нет, недалеко.",
+     "note": "Ar toli? — далеко ли: toli — далеко, netoli — недалеко. Iš stoties — откуда?, po pietų — когда?",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Ar turgus arti? — ___",
+     "options": [
+      "Taip, labai arti.",
+      "Ne, pas draugą.",
+      "Taip, rytoj vakare."
+     ],
+     "answer": "Taip, labai arti.",
+     "tr": "Рынок близко? — Да, очень близко.",
+     "note": "Ar arti? — близко ли: arti — близко, toli — далеко. Pas draugą — к кому?, rytoj vakare — когда?",
+     "prompt": "Что ответить?"
     }
    ]
   },
@@ -1135,6 +1388,45 @@ window.LT_DATA.push({
      "answer": "ketvirtadienį",
      "tr": "Сегодня суббота. Позавчера, в четверг, я был на концерте.",
      "note": "ketvirtadienis → ketvirtadienį (Kada? — винительный). Užvakar — позавчера: суббота − 2 дня = четверг."
+    },
+    {
+     "type": "match",
+     "pairs": [
+      [
+       "pavasaris",
+       "весна"
+      ],
+      [
+       "vasara",
+       "лето"
+      ],
+      [
+       "ruduo",
+       "осень"
+      ],
+      [
+       "žiema",
+       "зима"
+      ],
+      [
+       "metų laikas",
+       "время года"
+      ]
+     ],
+     "prompt": "Времена года"
+    },
+    {
+     "q": "Kas netinka? Savaitės dienos:",
+     "options": [
+      "antradienis",
+      "trečiadienis",
+      "penktadienis",
+      "gimtadienis"
+     ],
+     "answer": "gimtadienis",
+     "tr": "Что не подходит? Дни недели:",
+     "note": "Gimtadienis — день рождения, а не день недели. Antradienis, trečiadienis, penktadienis — вторник, среда, пятница.",
+     "prompt": "Лишнее слово"
     }
    ]
   },
@@ -1349,6 +1641,18 @@ window.LT_DATA.push({
      "answer": "Ne, jam labiau patinka žiūrėti filmus.",
      "tr": "Твоему брату нравится читать? — Нет, ему больше нравится смотреть фильмы.",
      "note": "Jam labiau patinka … — ему больше нравится …: ответ на Ar jam patinka …? «Taip, į biblioteką» отвечает на «куда?», а «Penktadienį vakare» — на «когда?».",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Ar jūs dažnai einate į teatrą? — ___",
+     "options": [
+      "Retai.",
+      "Rytoj.",
+      "Su draugais."
+     ],
+     "answer": "Retai.",
+     "tr": "Вы часто ходите в театр? — Редко.",
+     "note": "Ar dažnai …? — «часто ли?»: отвечают наречием частоты — dažnai, kartais, retai. Rytoj — ответ на Kada?, su draugais — на Su kuo?",
      "prompt": "Что ответить?"
     }
    ]
@@ -2613,7 +2917,7 @@ window.LT_DATA.push({
    "id": "u4-transportas",
    "title": "Kelionės ir transportas — поездки и транспорт",
    "subtitle": "4C · Транспорт, вокзал, порт и аэропорт, билеты, багаж и документы.",
-   "rule": "<p>Слова урока по темам:</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Тема</th><th>Слова</th></tr><tr><td>транспорт</td><td>lėktuvas, traukinys, laivas, keltas, autobusas, troleibusas, automobilis, dviratis, motociklas, motoroleris, paspirtukas</td></tr><tr><td>вокзал, порт, аэропорт</td><td>geležinkelio stotis, autobusų stotis, oro uostas, uostas, peronas, bilietų kasa, tvarkaraštis, skrydis</td></tr><tr><td>билеты</td><td>bilietas į vieną pusę, pirmyn ir atgal, su nuolaida, elektroninis bilietas</td></tr><tr><td>багаж и документы</td><td>bagažas, rankinis bagažas, lagaminas, kuprinė, krepšys, skysčiai, pasas, draudimas</td></tr></table></div><p>Билет на какой транспорт — родительный перед словом: <i lang=\"lt\">traukinio, lėktuvo, autobuso bilietas</i>. Билет куда — <i lang=\"lt\">į</i> + винительный: <i lang=\"lt\">bilietas į Kauną</i>. Туда и обратно — <i lang=\"lt\">pirmyn ir atgal</i> (то же: <i lang=\"lt\">į abi puses</i>), со скидкой — <i lang=\"lt\">su nuolaida</i>.</p><p>Не путай: <i lang=\"lt\">kelionė</i> — поездка, путешествие, а <i lang=\"lt\">kelias</i> — дорога; <i lang=\"lt\">keleivis, keleivė</i> — пассажир, пассажирка; <i lang=\"lt\">skrydis</i> — полёт, рейс (<i lang=\"lt\">tiesioginis skrydis</i> — прямой рейс); <i lang=\"lt\">uostas</i> — порт, <i lang=\"lt\">oro uostas</i> — аэропорт.</p><p>Пожелание — в родительном (как <i lang=\"lt\">Geros dienos!</i>): <i lang=\"lt\">Geros kelionės!</i> — Счастливого пути! Общественный транспорт — <i lang=\"lt\">viešasis transportas</i>.</p><p>Ловушка: «на вокзале» — местный падеж без предлога (<i lang=\"lt\">stotyje</i>; «на перроне» — <i lang=\"lt\">perone</i>, говорят и <i lang=\"lt\">ant perono</i>), а «билет на поезд» — родительный (<i lang=\"lt\">traukinio bilietas</i>), не <i lang=\"lt\">ant</i>.</p>",
+   "rule": "<p>Слова урока по темам:</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Тема</th><th>Слова</th></tr><tr><td>транспорт</td><td>lėktuvas, traukinys, laivas, keltas, autobusas, troleibusas, automobilis, dviratis, motociklas, motoroleris, paspirtukas</td></tr><tr><td>вокзал, порт, аэропорт</td><td>geležinkelio stotis, autobusų stotis, oro uostas, uostas, peronas, bilietų kasa, tvarkaraštis, skrydis</td></tr><tr><td>билеты</td><td>bilietas į vieną pusę, pirmyn ir atgal, su nuolaida, elektroninis bilietas</td></tr><tr><td>багаж и документы</td><td>bagažas, rankinis bagažas, lagaminas, kuprinė, krepšys, skysčiai, pasas, draudimas</td></tr></table></div><p>Билет на какой транспорт — родительный перед словом: <i lang=\"lt\">traukinio, lėktuvo, autobuso bilietas</i>. Билет куда — <i lang=\"lt\">į</i> + винительный: <i lang=\"lt\">bilietas į Kauną</i>. Туда и обратно — <i lang=\"lt\">pirmyn ir atgal</i> (то же: <i lang=\"lt\">į abi puses</i>), со скидкой — <i lang=\"lt\">su nuolaida</i>.</p><p>Не путай: <i lang=\"lt\">kelionė</i> — поездка, путешествие, а <i lang=\"lt\">kelias</i> — дорога; <i lang=\"lt\">keleivis, keleivė</i> — пассажир, пассажирка; <i lang=\"lt\">skrydis</i> — полёт, рейс (<i lang=\"lt\">tiesioginis skrydis</i> — прямой рейс); <i lang=\"lt\">uostas</i> — порт, <i lang=\"lt\">oro uostas</i> — аэропорт.</p><p>Пожелание — в родительном (как <i lang=\"lt\">Geros dienos!</i>): <i lang=\"lt\">Geros kelionės!</i> — Счастливого пути! Общественный транспорт — <i lang=\"lt\">viešasis transportas</i>.</p><p>Ловушка: «на вокзале» — местный падеж без предлога (<i lang=\"lt\">stotyje</i>; «на перроне» — <i lang=\"lt\">perone</i>, говорят и <i lang=\"lt\">ant perono</i>), а «билет на поезд» — родительный (<i lang=\"lt\">traukinio bilietas</i>), не <i lang=\"lt\">ant</i>.</p><p>В кассе: <i lang=\"lt\">vieta prie lango</i> — место у окна; <i lang=\"lt\">tiesioginis autobusas</i> — прямой автобус, без пересадки; <i lang=\"lt\">persėsti</i> — пересесть (<i lang=\"lt\">reikia persėsti</i> — нужна пересадка); <i lang=\"lt\">aikštelė</i> — посадочная площадка на автовокзале (<i lang=\"lt\">iš antros aikštelės</i> — со второй площадки); <i lang=\"lt\">centas</i> — цент (<i lang=\"lt\">dvidešimt centų</i>); <i lang=\"lt\">pusvalandis</i> — полчаса (<i lang=\"lt\">laukti pusvalandį</i>).</p>",
    "items": [
     {
      "type": "match",
@@ -2855,6 +3159,102 @@ window.LT_DATA.push({
      "tr": "Сегодня я лечу в Исландию! — Счастливого пути!",
      "note": "Пожелание — в родительном (как Geros dienos!): kelionė → Geros kelionės!",
      "prompt": "Что пожелать?"
+    },
+    {
+     "q": "Kokios vietos norėtumėte? — ___",
+     "options": [
+      "Prie lango, jeigu galima.",
+      "Į vieną pusę, prašau.",
+      "Rytoj, devintą valandą."
+     ],
+     "answer": "Prie lango, jeigu galima.",
+     "tr": "Какое место вы хотели бы? — У окна, если можно.",
+     "note": "Kokios vietos? — о месте в автобусе (norėti ko? — родительный): prie lango — у окна. Į vieną pusę — о билете, rytoj, devintą valandą — ответ на Kada?",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "___ — Aštuoniolikta, prie lango.",
+     "options": [
+      "Kelinta mano vieta?",
+      "Kelintą valandą važiuojame?",
+      "Kiek laiko reikia laukti?"
+     ],
+     "answer": "Kelinta mano vieta?",
+     "tr": "Какое у меня место? — Восемнадцатое, у окна.",
+     "note": "Kelinta vieta? — порядковое в именительном: aštuoniolikta. На Kelintą valandą? ответили бы aštuonioliktą, на Kiek laiko? — pusvalandį.",
+     "prompt": "О чём спросили?"
+    },
+    {
+     "q": "Kiek kainuoja bilietas į Taliną? — ___",
+     "options": [
+      "Aštuoniolika eurų trisdešimt centų.",
+      "Aštuonioliktą valandą trisdešimt minučių.",
+      "Iš aštuonioliktos aikštelės."
+     ],
+     "answer": "Aštuoniolika eurų trisdešimt centų.",
+     "tr": "Сколько стоит билет до Таллина? — Восемнадцать евро тридцать центов.",
+     "note": "Kiek kainuoja? — цена: eurų, centų (после 11–19 и десятков — родительный мн. ч.). Aštuonioliktą valandą — «в восемнадцать часов», iš aštuonioliktos aikštelės — «с восемнадцатой площадки».",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "___ — Ne, autobusas tiesioginis.",
+     "options": [
+      "Ar reikia persėsti?",
+      "Ar bilietas su nuolaida?",
+      "Ar yra vietų prie lango?"
+     ],
+     "answer": "Ar reikia persėsti?",
+     "tr": "Нужно ли пересаживаться? — Нет, автобус прямой.",
+     "note": "Tiesioginis autobusas — прямой: persėsti (пересаживаться) не нужно. На вопросы о скидке и о местах у окна так не отвечают.",
+     "prompt": "О чём спросили?"
+    },
+    {
+     "q": "Kur reikia persėsti? — ___",
+     "options": [
+      "Rygoje, į kitą autobusą.",
+      "Į Rygą, pirmyn ir atgal.",
+      "Iš Rygos, antrą valandą."
+     ],
+     "answer": "Rygoje, į kitą autobusą.",
+     "tr": "Где нужно пересесть? — В Риге, на другой автобус.",
+     "note": "Kur reikia persėsti? — где: местный падеж Rygoje; persėsti į + винительный. Į Rygą — куда едем, iš Rygos — откуда.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Kiek laiko reikia laukti kito autobuso? — ___",
+     "options": [
+      "Tik pusvalandį.",
+      "Pusę devintos.",
+      "Devintoje aikštelėje."
+     ],
+     "answer": "Tik pusvalandį.",
+     "tr": "Сколько нужно ждать следующего автобуса? — Всего полчаса.",
+     "note": "Kiek laiko? — сколько времени: pusvalandis → pusvalandį (винительный). Pusę devintos — «в половине девятого» (Kelintą valandą?), devintoje aikštelėje — где?",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Iš kelintos aikštelės važiuoja autobusas į Klaipėdą? — ___",
+     "options": [
+      "Iš ketvirtos.",
+      "Iš ketvirto.",
+      "Ketvirtą valandą."
+     ],
+     "answer": "Iš ketvirtos.",
+     "tr": "С какой площадки отправляется автобус в Клайпеду? — С четвёртой.",
+     "note": "Iš kelintos aikštelės? — iš + родительный, род как у aikštelė (ж. р.): ketvirta → iš ketvirtos. Iš ketvirto — мужской род (ketvirtas → ketvirto); ketvirtą valandą — «в четыре часа».",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "___ — Penktadienį, apie devintą ryto.",
+     "options": [
+      "Kurią dieną važiuojate?",
+      "Kokios vietos norėtumėte?",
+      "Kiek kainuoja bilietas?"
+     ],
+     "answer": "Kurią dieną važiuojate?",
+     "tr": "В какой день вы едете? — В пятницу, около девяти утра.",
+     "note": "Penktadienį, apie devintą ryto — день и час: ответ на Kurią dieną? — «в какой день?» (kuri → kurią, как ši → šią). На Kokios vietos? ответили бы prie lango, на Kiek kainuoja? — ценой.",
+     "prompt": "О чём спросили?"
     }
    ]
   },
@@ -2862,7 +3262,7 @@ window.LT_DATA.push({
    "id": "u4-autobusu",
    "title": "Kuo važiuoji? Autobusu, penktu troleibusu — на чём едешь",
    "subtitle": "4C · Транспорт в творительном: troleibusu, dviračiu, mašina; pėsčiomis, taksi, zuikiu; номер: penktu, dvidešimt aštuntu autobusu.",
-   "rule": "<p><i lang=\"lt\">Kuo važiuoji?</i> — на чём едешь? Транспорт — творительный падеж без предлога: <i lang=\"lt\">važiuoju autobusu, skrendu lėktuvu, plaukiu laivu</i> (не <i lang=\"lt\">su</i>, не <i lang=\"lt\">ant</i>, не местный падеж).</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Kas?</th><th>Kuo?</th><th>Пример</th></tr><tr><td>-as</td><td>-u</td><td>troleibusas → troleibusu, keltas → keltu</td></tr><tr><td>-is</td><td>-iu</td><td>automobilis → automobiliu; dviratis → dviračiu (t → č)</td></tr><tr><td>-ys</td><td>-iu</td><td>traukinys → traukiniu</td></tr><tr><td>-a</td><td>-a</td><td>mašina → mašina</td></tr><tr><td>мн. ч.</td><td>-ais, -omis</td><td>dviračiais, mašinomis</td></tr></table></div><p>Не изменяются: <i lang=\"lt\">taksi, metro</i>. Пешком — <i lang=\"lt\">pėsčiomis</i>, зайцем — <i lang=\"lt\">važiuoti zuikiu</i>. Глагол — по транспорту: <i lang=\"lt\">važiuoti autobusu, skristi lėktuvu, plaukti laivu, eiti pėsčiomis</i>. Путь — тоже творительный: <i lang=\"lt\">eik šia gatve</i> (по этой улице). Где? — местный: <i lang=\"lt\">sėdžiu autobuse</i>, но <i lang=\"lt\">važiuoju autobusu</i>.</p><p>Номер — порядковое числительное: <i lang=\"lt\">Kelintas autobusas? — Penktas. Kelintu autobusu? — Penktu</i> (<i lang=\"lt\">trečias → trečiu</i>). 11–19: <i lang=\"lt\">trylika → tryliktas</i>; десятки: <i lang=\"lt\">dvidešimt → dvidešimtas</i>. В составном числе меняется только последнее слово: <i lang=\"lt\">dvidešimt aštuntu</i>.</p><p>Ловушки: <i lang=\"lt\">važiuoju mašina</i> (пишется как именительный); <i lang=\"lt\">dviračiu</i>, не «dviratiu»; не «su autobusu»; не «dvidešimtu aštuntu».</p>",
+   "rule": "<p><i lang=\"lt\">Kuo važiuoji?</i> — на чём едешь? Транспорт — творительный падеж без предлога: <i lang=\"lt\">važiuoju autobusu, skrendu lėktuvu, plaukiu laivu</i> (не <i lang=\"lt\">su</i>, не <i lang=\"lt\">ant</i>, не местный падеж).</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Kas?</th><th>Kuo?</th><th>Пример</th></tr><tr><td>-as</td><td>-u</td><td>troleibusas → troleibusu, keltas → keltu</td></tr><tr><td>-is</td><td>-iu</td><td>automobilis → automobiliu; dviratis → dviračiu (t → č)</td></tr><tr><td>-ys</td><td>-iu</td><td>traukinys → traukiniu</td></tr><tr><td>-a</td><td>-a</td><td>mašina → mašina</td></tr><tr><td>мн. ч.</td><td>-ais, -omis</td><td>dviračiais, mašinomis</td></tr></table></div><p>Не изменяются: <i lang=\"lt\">taksi, metro</i>. Пешком — <i lang=\"lt\">pėsčiomis</i>, зайцем — <i lang=\"lt\">važiuoti zuikiu</i>. Глагол — по транспорту: <i lang=\"lt\">važiuoti autobusu, skristi lėktuvu, plaukti laivu, eiti pėsčiomis</i>. Путь — тоже творительный: <i lang=\"lt\">eik šia gatve</i> (по этой улице). Где? — местный: <i lang=\"lt\">sėdžiu autobuse</i>, но <i lang=\"lt\">važiuoju autobusu</i>.</p><p>Номер — порядковое числительное: <i lang=\"lt\">Kelintas autobusas? — Penktas. Kelintu autobusu? — Penktu</i> (<i lang=\"lt\">trečias → trečiu</i>). 11–19: <i lang=\"lt\">trylika → tryliktas</i>; десятки: <i lang=\"lt\">dvidešimt → dvidešimtas</i>. В составном числе меняется только последнее слово: <i lang=\"lt\">dvidešimt aštuntu</i>.</p><p>Ловушки: <i lang=\"lt\">važiuoju mašina</i> (пишется как именительный); <i lang=\"lt\">dviračiu</i>, не «dviratiu»; не «su autobusu»; не «dvidešimtu aštuntu».</p><p>Во мн. ч. прилагательное стоит в том же падеже, что и существительное: <i lang=\"lt\">naujais dviračiais</i> — на новых велосипедах, <i lang=\"lt\">naujomis mašinomis</i> — на новых машинах. В ед. ч. было бы <i lang=\"lt\">nauju dviračiu, nauja mašina</i>.</p>",
    "items": [
     {
      "type": "match",
@@ -3126,6 +3526,72 @@ window.LT_DATA.push({
      "answer": "Trisdešimt pirmas",
      "tr": "Какой автобус идёт в аэропорт? — Тридцать первый.",
      "note": "Koks autobusas? — именительный: trisdešimt pirmas. Меняется только последнее слово."
+    },
+    {
+     "q": "Mūsų mieste žmonės į darbą važiuoja naujais ___.",
+     "options": [
+      "autobusais",
+      "autobusu",
+      "autobusus"
+     ],
+     "answer": "autobusais",
+     "tr": "В нашем городе люди ездят на работу на новых автобусах.",
+     "note": "autobusai → autobusais: творительный мн. ч. на -ais, как у слова naujais рядом. Autobusu — ед. ч. (на одном автобусе), autobusus — винительный."
+    },
+    {
+     "q": "Į Ameriką žmonės skrenda ___.",
+     "options": [
+      "lėktuvais",
+      "lėktuvus",
+      "lėktuvai"
+     ],
+     "answer": "lėktuvais",
+     "tr": "В Америку люди летают на самолётах.",
+     "note": "lėktuvai → lėktuvais: Kuo? — творительный мн. ч. на -ais. Lėktuvus — винительный, lėktuvai — именительный."
+    },
+    {
+     "q": "Į kitus miestus mes dažnai važiuojame naktiniais ___.",
+     "options": [
+      "traukiniais",
+      "traukiniu",
+      "traukinius"
+     ],
+     "answer": "traukiniais",
+     "tr": "В другие города мы часто ездим на ночных поездах.",
+     "note": "traukiniai → traukiniais: -ys → мн. ч. -iai → творительный -iais. Traukiniu — ед. ч., traukinius — винительный."
+    },
+    {
+     "q": "Vaikai kieme važinėja mažais ___.",
+     "options": [
+      "dviračiais",
+      "dviračiu",
+      "dviračiuose"
+     ],
+     "answer": "dviračiais",
+     "tr": "Дети катаются во дворе на маленьких велосипедах.",
+     "note": "dviračiai → dviračiais: творительный мн. ч. на -iais. Dviračiu — ед. ч. (на одном велосипеде), dviračiuose — местный падеж."
+    },
+    {
+     "q": "Mano brolis mėgsta važinėti senomis ___.",
+     "options": [
+      "mašinomis",
+      "mašina",
+      "mašinas"
+     ],
+     "answer": "mašinomis",
+     "tr": "Мой брат любит ездить на старых машинах.",
+     "note": "mašinos → mašinomis: у слов на -a творительный мн. ч. на -omis, как у senomis. Mašina — ед. ч. (было бы sena mašina), mašinas — винительный."
+    },
+    {
+     "q": "Vasarą turistai plaukioja po ežerą ___.",
+     "options": [
+      "jachtomis",
+      "jachtas",
+      "jachtos"
+     ],
+     "answer": "jachtomis",
+     "tr": "Летом туристы плавают по озеру на яхтах.",
+     "note": "jachtos → jachtomis: у слов на -a творительный мн. ч. на -omis. Jachtas — винительный, jachtos — именительный мн. ч."
     }
    ]
   },
@@ -3956,6 +4422,78 @@ window.LT_DATA.push({
      "tr": "Сколько дней вы будете в Ниде? — Три дня.",
      "note": "Kiek dienų? — сколько дней: tris dienas (винительный). Kitą savaitę отвечает на Kada?, trečią dieną — на Kelintą dieną?",
      "prompt": "Что ответить?"
+    },
+    {
+     "q": "Gal sekmadienį važiuokime prie ežero? — ___",
+     "options": [
+      "Mielai! Sekmadienį bus šilta.",
+      "Ačiū, ir tau gero sekmadienio!",
+      "Taip, sekmadienį buvau namie."
+     ],
+     "answer": "Mielai! Sekmadienį bus šilta.",
+     "tr": "Может, в воскресенье поедем на озеро? — С удовольствием! В воскресенье будет тепло.",
+     "note": "На предложение Gal važiuokime …? соглашаются: Mielai! «Ir tau gero sekmadienio» — ответ на пожелание, а buvau — о прошлом.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "___ — Mielai! O koks filmas?",
+     "options": [
+      "Gal šį vakarą eikime į kiną?",
+      "Kur susitiksime šį vakarą?",
+      "Kelintą valandą prasideda filmas?"
+     ],
+     "answer": "Gal šį vakarą eikime į kiną?",
+     "tr": "Может, сегодня вечером пойдём в кино? — С удовольствием! А какой фильм?",
+     "note": "Mielai! — согласие на предложение (Gal eikime …?), а O koks filmas? — встречный вопрос. На Kur? и Kelintą valandą? отвечают местом и часом.",
+     "prompt": "О чём спросили?"
+    },
+    {
+     "q": "Penktadienį eikime į parką! — O kas ten bus? — ___",
+     "options": [
+      "Džiazo koncertas.",
+      "Prie įėjimo.",
+      "Pusę aštuntos."
+     ],
+     "answer": "Džiazo koncertas.",
+     "tr": "Давай в пятницу пойдём в парк! — А что там будет? — Джазовый концерт.",
+     "note": "O kas ten bus? — «а что там будет?»: отвечают событием в именительном (koncertas, paroda). Prie įėjimo — ответ на Kur?, pusę aštuntos — на Kelintą valandą?",
+     "prompt": "Что дальше?"
+    },
+    {
+     "q": "Kur susitiksime šeštadienį? — ___",
+     "options": [
+      "Kavinėje prie turgaus.",
+      "Į kavinę prie turgaus.",
+      "Dešimtą valandą ryto."
+     ],
+     "answer": "Kavinėje prie turgaus.",
+     "tr": "Где встретимся в субботу? — В кафе у рынка.",
+     "note": "Kur susitiksime? — где: местный падеж kavinėje (и prie + родительный: prie turgaus). Į kavinę — куда?, dešimtą valandą — ответ на Kelintą valandą?",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "___ — Prie įėjimo į kino teatrą.",
+     "options": [
+      "Kur susitiksime?",
+      "Kada susitiksime?",
+      "Ką veiksime vakare?"
+     ],
+     "answer": "Kur susitiksime?",
+     "tr": "Где встретимся? — У входа в кинотеатр.",
+     "note": "Prie įėjimo — «у входа» (prie + родительный): место, ответ на Kur? На Kada? ответили бы днём или часом, на Ką veiksime? — глаголом.",
+     "prompt": "О чём спросили?"
+    },
+    {
+     "q": "Kelintą valandą susitinkame? — ___",
+     "options": [
+      "Septintą, prie pašto.",
+      "Septintu autobusu.",
+      "Septynias valandas."
+     ],
+     "answer": "Septintą, prie pašto.",
+     "tr": "Во сколько встречаемся? — В семь, у почты.",
+     "note": "Kelintą valandą? — порядковое в винительном: septintą. Septintu autobusu — «на седьмом автобусе» (Kuo?), septynias valandas — «семь часов» (Kiek laiko?).",
+     "prompt": "Что ответить?"
     }
    ]
   },
@@ -4474,6 +5012,19 @@ window.LT_DATA.push({
      "note": "«Девятого мая» (когда?) — месяц в родительном, число в винительном: gegužės devintą.",
      "prompt": "Как это по-литовски?",
      "lang": "ru"
+    },
+    {
+     "q": "Kas netinka? Mėnesiai:",
+     "options": [
+      "vasaris",
+      "spalis",
+      "liepa",
+      "vasara"
+     ],
+     "answer": "vasara",
+     "tr": "Что не подходит? Месяцы:",
+     "note": "Vasara — лето, время года, а не месяц. Не путай: vasaris — февраль, vasara — лето.",
+     "prompt": "Лишнее слово"
     }
    ]
   },
@@ -5441,6 +5992,138 @@ window.LT_DATA.push({
      "answer": "pas",
      "tr": "В субботу я еду к тёте в Кедайняй.",
      "note": "pas + винительный — к кому: pas tetą. Apie tetą — «о тёте», su требует творительного."
+    },
+    {
+     "q": "Sekmadieniais mėgstame vaikščioti ___ mišką.",
+     "options": [
+      "po",
+      "prie",
+      "tarp"
+     ],
+     "answer": "po",
+     "tr": "По воскресеньям мы любим гулять по лесу.",
+     "note": "po + винительный — «по» (туда-сюда): po mišką. Prie и tarp требуют родительного: prie miško."
+    },
+    {
+     "q": "Dviratį palikau ___ parduotuvės.",
+     "options": [
+      "prie",
+      "pas",
+      "apie"
+     ],
+     "answer": "prie",
+     "tr": "Велосипед я оставил у магазина.",
+     "note": "prie + родительный — у, возле: prie parduotuvės. Pas и apie требуют винительного; pas — у человека (pas draugą)."
+    },
+    {
+     "q": "Sekmadienį su drauge einu ___ fotografijų parodą.",
+     "options": [
+      "į",
+      "pas",
+      "prie"
+     ],
+     "answer": "į",
+     "tr": "В воскресенье я иду с подругой на выставку фотографий.",
+     "note": "В место, на событие — į + винительный: į parodą. Pas — только к человеку; после prie был бы родительный: prie parodos."
+    },
+    {
+     "q": "Kitais metais keliausime ___ Norvegiją.",
+     "options": [
+      "po",
+      "pas",
+      "su"
+     ],
+     "answer": "po",
+     "tr": "В следующем году мы будем путешествовать по Норвегии.",
+     "note": "po + винительный — «по стране»: keliauti po Norvegiją. Pas — только к человеку, su требует творительного."
+    },
+    {
+     "q": "Vasarą savaitgaliais važiuojame ___ ežero.",
+     "options": [
+      "prie",
+      "į",
+      "pas"
+     ],
+     "answer": "prie",
+     "tr": "Летом по выходным мы ездим на озеро.",
+     "note": "К воде — prie + родительный: prie ežero. После į и pas был бы винительный (į ežerą — в воду)."
+    },
+    {
+     "q": "Draugė man daug pasakojo ___ Portugaliją.",
+     "options": [
+      "apie",
+      "po",
+      "pas"
+     ],
+     "answer": "apie",
+     "tr": "Подруга много рассказывала мне о Португалии.",
+     "note": "apie + винительный — о чём: pasakoti apie Portugaliją. Po Portugaliją — «по Португалии» (keliauti po …); pas — только к человеку."
+    },
+    {
+     "q": "Kiekvieną rytą autobusas atvažiuoja prie ___.",
+     "options": [
+      "mokyklos",
+      "mokyklą",
+      "mokykloje"
+     ],
+     "answer": "mokyklos",
+     "tr": "Каждое утро автобус подъезжает к школе.",
+     "note": "mokykla → prie mokyklos: prie + родительный, -a → -os. Mokyklą — после į, mokykloje — где? без предлога."
+    },
+    {
+     "q": "Mūsų sodas yra prie ___.",
+     "options": [
+      "upės",
+      "upę",
+      "upėje"
+     ],
+     "answer": "upės",
+     "tr": "Наш сад находится у реки.",
+     "note": "upė → prie upės: prie + родительный, -ė → -ės. Upėje — «в реке», без предлога."
+    },
+    {
+     "q": "Taksi veža turistus tiesiai prie ___.",
+     "options": [
+      "viešbučio",
+      "viešbutį",
+      "viešbutyje"
+     ],
+     "answer": "viešbučio",
+     "tr": "Такси везёт туристов прямо к гостинице.",
+     "note": "viešbutis → prie viešbučio: prie + родительный, -is → -io, перед -io t → č. Viešbutį — после į."
+    },
+    {
+     "q": "Susitinkame pusę septintos prie ___.",
+     "options": [
+      "teatro",
+      "teatrą",
+      "teatre"
+     ],
+     "answer": "teatro",
+     "tr": "Встречаемся в половине седьмого у театра.",
+     "note": "teatras → prie teatro: prie + родительный, -as → -o. Teatre — «в театре», без предлога."
+    },
+    {
+     "q": "Iš stoties turistai eina prie ___.",
+     "options": [
+      "pilies",
+      "pilį",
+      "pilyje"
+     ],
+     "answer": "pilies",
+     "tr": "С вокзала туристы идут к замку.",
+     "note": "pilis → prie pilies: prie + родительный; у слов женского рода на -is — -ies, как stotis → stoties. Pilį — после į."
+    },
+    {
+     "q": "Vakarais senelis sėdi prie naujo ___.",
+     "options": [
+      "televizoriaus",
+      "televizorių",
+      "televizoriuje"
+     ],
+     "answer": "televizoriaus",
+     "tr": "По вечерам дедушка сидит у нового телевизора.",
+     "note": "televizorius → prie naujo televizoriaus: prie + родительный, -ius → -iaus. Televizorių — винительный (и родительный мн. ч., но naujo — ед. ч.); televizoriuje — «в телевизоре»."
     }
    ]
   },

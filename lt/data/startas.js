@@ -8,7 +8,7 @@ window.LT_DATA.push({
    "id": "st-rod",
    "title": "Jis ar ji? — род и местоимения",
    "subtitle": "Startas · jis, ji, jie, jos, mes, jūs.",
-   "rule": "<div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Мужской род (jis)</th><th>Женский род (ji)</th></tr><tr><td>-as: stalas, Tomas</td><td>-a: knyga, Lietuva</td></tr><tr><td>-is: automobilis</td><td>-ė: gatvė, kavinė</td></tr><tr><td>-ys: traukinys</td><td>-is (часть слов): stotis, naktis, moteris, šalis</td></tr><tr><td>-us, -ius: sūnus, muziejus</td><td></td></tr></table></div><p>Слова «оно» нет: каждая вещь — <i lang=\"lt\">jis</i> или <i lang=\"lt\">ji</i>. Исключения: <i lang=\"lt\">kolega</i> и <i lang=\"lt\">dėdė</i> — мужского рода.</p><p>Во множественном: <i lang=\"lt\">jie</i> — мужчины или смешанная группа, <i lang=\"lt\">jos</i> — только женщины. <i lang=\"lt\">aš ir tu</i> → <i lang=\"lt\">mes</i>, <i lang=\"lt\">tu ir Tomas</i> → <i lang=\"lt\">jūs</i>.</p>",
+   "rule": "<div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Мужской род (jis)</th><th>Женский род (ji)</th></tr><tr><td>-as: stalas, Tomas</td><td>-a: knyga, Lietuva</td></tr><tr><td>-is: automobilis</td><td>-ė: gatvė, kavinė</td></tr><tr><td>-ys: traukinys</td><td>-is (часть слов): stotis, naktis, moteris, šalis</td></tr><tr><td>-us, -ius: sūnus, muziejus</td><td></td></tr></table></div><p>Слова «оно» нет: каждая вещь — <i lang=\"lt\">jis</i> или <i lang=\"lt\">ji</i>. Исключения: <i lang=\"lt\">kolega</i> и <i lang=\"lt\">dėdė</i> — мужского рода.</p><p>Во множественном: <i lang=\"lt\">jie</i> — мужчины или смешанная группа, <i lang=\"lt\">jos</i> — только женщины. <i lang=\"lt\">aš ir tu</i> → <i lang=\"lt\">mes</i>, <i lang=\"lt\">tu ir Tomas</i> → <i lang=\"lt\">jūs</i>.</p><p>Люди: <i lang=\"lt\">ponas</i> — господин, <i lang=\"lt\">ponia</i> — госпожа, <i lang=\"lt\">panelė</i> — девушка, барышня; <i lang=\"lt\">vyras</i> — мужчина, муж, <i lang=\"lt\">žmona</i> — жена; <i lang=\"lt\">kolega</i> (он) — <i lang=\"lt\">kolegė</i> (она); <i lang=\"lt\">vadovas</i> — руководитель. Фамилия замужней женщины — на <i lang=\"lt\">-ienė</i>: <i lang=\"lt\">Butkus</i> → <i lang=\"lt\">Butkienė</i>.</p>",
    "items": [
     {
      "q": "knyga",
@@ -264,6 +264,97 @@ window.LT_DATA.push({
      ],
      "answer": "jie",
      "prompt": "Замени местоимением"
+    },
+    {
+     "type": "match",
+     "pairs": [
+      [
+       "ponas",
+       "господин"
+      ],
+      [
+       "ponia",
+       "госпожа"
+      ],
+      [
+       "panelė",
+       "девушка, барышня"
+      ],
+      [
+       "vyras",
+       "мужчина, муж"
+      ],
+      [
+       "žmona",
+       "жена"
+      ]
+     ],
+     "prompt": "Кто это?"
+    },
+    {
+     "q": "Kas netinka? Vyras:",
+     "options": [
+      "kolega",
+      "sūnus",
+      "direktorius",
+      "žmona"
+     ],
+     "answer": "žmona",
+     "tr": "Что не подходит? Мужчина:",
+     "note": "Žmona — жена. Kolega — мужчина, хотя слово на -a. Sūnus — сын.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Vyras:",
+     "options": [
+      "dėdė",
+      "ponas",
+      "studentas",
+      "panelė"
+     ],
+     "answer": "panelė",
+     "tr": "Что не подходит? Мужчина:",
+     "note": "Panelė — девушка. Dėdė (дядя) — мужчина, хотя слово на -ė.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Moteris:",
+     "options": [
+      "kolegė",
+      "žmona",
+      "studentė",
+      "kolega"
+     ],
+     "answer": "kolega",
+     "tr": "Что не подходит? Женщина:",
+     "note": "Kolega — мужчина, женщина — kolegė.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Moteris:",
+     "options": [
+      "Agnė",
+      "Butkienė",
+      "panelė",
+      "dėdė"
+     ],
+     "answer": "dėdė",
+     "tr": "Что не подходит? Женщина:",
+     "note": "Dėdė — дядя, мужчина. Butkienė — фамилия замужней женщины (-ienė).",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Vyras:",
+     "options": [
+      "direktorius",
+      "vadovas",
+      "studentas",
+      "moteris"
+     ],
+     "answer": "moteris",
+     "tr": "Что не подходит? Мужчина:",
+     "note": "Moteris — женщина, хотя слово на -is.",
+     "prompt": "Лишнее слово"
     }
    ]
   },

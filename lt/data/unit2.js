@@ -8,7 +8,7 @@ window.LT_DATA.push({
    "id": "u2-seima",
    "title": "Šeima — семья",
    "subtitle": "2A · Родственники, семейное положение, возраст.",
-   "rule": "<p>Слова о семье. Двоюродные родственники — с приставкой <i lang=\"lt\">pus-</i>: <i lang=\"lt\">pusbrolis, pusseserė</i>; правнуки и прадеды — с <i lang=\"lt\">pro-</i>: <i lang=\"lt\">proanūkis, prosenelis</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Lietuviškai</th><th>По-русски</th></tr><tr><td>dėdė</td><td>дядя (мужского рода, хотя на -ė)</td></tr><tr><td>teta</td><td>тётя</td></tr><tr><td>pusbrolis / pusseserė</td><td>двоюродный брат / сестра</td></tr><tr><td>sūnėnas / dukterėčia</td><td>племянник / племянница</td></tr><tr><td>anūkas / anūkė</td><td>внук / внучка</td></tr><tr><td>močiutė, senelė / senelis</td><td>бабушка / дедушка</td></tr><tr><td>tėvai</td><td>родители</td></tr><tr><td>seneliai</td><td>бабушка и дедушка</td></tr></table></div><p>Семейное положение зависит от рода: мужчина <i lang=\"lt\">vedęs</i> (женат), женщина <i lang=\"lt\">ištekėjusi</i> (замужем); <i lang=\"lt\">išsiskyręs / išsiskyrusi</i> — разведён(а).</p><p>Возраст: <i lang=\"lt\">Kiek tau metų?</i> Похож на кого: <i lang=\"lt\">panašus (panaši) į</i> + винительный: <i lang=\"lt\">panašus į tėtį</i>.</p>",
+   "rule": "<p>Слова о семье. Двоюродные родственники — с приставкой <i lang=\"lt\">pus-</i>: <i lang=\"lt\">pusbrolis, pusseserė</i>; правнуки и прадеды — с <i lang=\"lt\">pro-</i>: <i lang=\"lt\">proanūkis, prosenelis</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Lietuviškai</th><th>По-русски</th></tr><tr><td>dėdė</td><td>дядя (мужского рода, хотя на -ė)</td></tr><tr><td>teta</td><td>тётя</td></tr><tr><td>pusbrolis / pusseserė</td><td>двоюродный брат / сестра</td></tr><tr><td>sūnėnas / dukterėčia</td><td>племянник / племянница</td></tr><tr><td>anūkas / anūkė</td><td>внук / внучка</td></tr><tr><td>močiutė, senelė / senelis</td><td>бабушка / дедушка</td></tr><tr><td>tėvai</td><td>родители</td></tr><tr><td>seneliai</td><td>бабушка и дедушка</td></tr></table></div><p>Семейное положение зависит от рода: мужчина <i lang=\"lt\">vedęs</i> (женат), женщина <i lang=\"lt\">ištekėjusi</i> (замужем); <i lang=\"lt\">išsiskyręs / išsiskyrusi</i> — разведён(а).</p><p>Возраст: <i lang=\"lt\">Kiek tau metų?</i> Похож на кого: <i lang=\"lt\">panašus (panaši) į</i> + винительный: <i lang=\"lt\">panašus į tėtį</i>.</p><p><i lang=\"lt\">dar</i> — ещё, <i lang=\"lt\">jau ne-</i> — уже не: <i lang=\"lt\">senelis dar dirba</i> (ещё работает) — <i lang=\"lt\">jau nedirba</i> (уже не работает).</p><p>Короткий вопрос и ответ стоят в том же падеже, роде и числе, что и слово, о котором говорят: <i lang=\"lt\">Turiu seserį. — Vyresnę? — Ne, jaunesnę</i>; <i lang=\"lt\">Turiu dvi seseris. — Vyresnes?</i> (<i lang=\"lt\">vyresnis</i> — старший, <i lang=\"lt\">jaunesnis</i> — младший). Встречный вопрос: <i lang=\"lt\">O tavo? O tu?</i> — а твоя? а ты?</p>",
    "items": [
     {
      "type": "match",
@@ -299,6 +299,188 @@ window.LT_DATA.push({
      "answer": "mamą",
      "tr": "Моя сестра похожа на маму.",
      "note": "panaši į + ką? → винительный: mama → mamą."
+    },
+    {
+     "q": "Mildos vyras — Linas, o sesuo — Inga. Ingos vyras — Darius. Kas yra Mildos sesers vyras?",
+     "options": [
+      "Darius",
+      "Linas",
+      "Inga"
+     ],
+     "answer": "Darius",
+     "note": "Mildos sesuo — Inga, а муж Инги (Ingos vyras) — Darius. Linas — муж самой Милды.",
+     "prompt": "Кто это?"
+    },
+    {
+     "q": "Inga — Aldonos dukra. Ingos sesuo Milda turi dukrą Ugnę. Kas yra Ingos sesers dukra?",
+     "options": [
+      "Ugnė",
+      "Inga",
+      "Milda"
+     ],
+     "answer": "Ugnė",
+     "note": "Ingos sesuo — Milda, а её дочь (turi dukrą Ugnę) — Ugnė. Inga — дочь Алдоны.",
+     "prompt": "Кто это?"
+    },
+    {
+     "q": "Linas ir Milda turi dukrą Ugnę. Mildos sesuo Inga turi sūnų Matą. Kas yra Mato mama?",
+     "options": [
+      "Inga",
+      "Milda",
+      "Ugnė"
+     ],
+     "answer": "Inga",
+     "note": "Inga turi sūnų Matą — значит, мама Матаса — Inga. Milda — мама Угне.",
+     "prompt": "Кто это?"
+    },
+    {
+     "q": "Dariaus sesuo — Rasa, o žmona — Inga. Ingos sesuo — Milda. Kas yra Dariaus žmonos sesuo?",
+     "options": [
+      "Milda",
+      "Rasa",
+      "Inga"
+     ],
+     "answer": "Milda",
+     "note": "Dariaus žmona — Inga, а сестра Инги (Ingos sesuo) — Milda. Rasa — сестра самого Дарюса.",
+     "prompt": "Кто это?"
+    },
+    {
+     "q": "Inga — Antano dukra, o Matas — Ingos sūnus. Antanas yra Mato ___.",
+     "options": [
+      "senelis",
+      "dėdė",
+      "anūkas"
+     ],
+     "answer": "senelis",
+     "tr": "Инга — дочь Антанаса, а Матас — сын Инги. Антанас — дедушка Матаса.",
+     "note": "Мамин отец — senelis. Anūkas — наоборот: Matas yra Antano anūkas."
+    },
+    {
+     "q": "Mildos tėvai — Antanas ir Aldona, o dukra — Ugnė. Antanas ir Aldona yra Ugnės ___.",
+     "options": [
+      "seneliai",
+      "tėvai",
+      "anūkai"
+     ],
+     "answer": "seneliai",
+     "tr": "Родители Милды — Антанас и Алдона, а дочь — Угне. Антанас и Алдона — дедушка и бабушка Угне.",
+     "note": "Родители мамы — seneliai (дедушка и бабушка вместе). Tėvai они для Милды."
+    },
+    {
+     "q": "Ugnė — Mildos dukra, o Milda — Aldonos dukra. Ugnė yra Aldonos ___.",
+     "options": [
+      "anūkė",
+      "anūkas",
+      "močiutė"
+     ],
+     "answer": "anūkė",
+     "tr": "Угне — дочь Милды, а Милда — дочь Алдоны. Угне — внучка Алдоны.",
+     "note": "Дочь дочери — anūkė (внучка); anūkas — внук. Močiutė — это Aldona для Угне."
+    },
+    {
+     "q": "Antano dukrų vaikai — Matas ir Ugnė. Matas ir Ugnė yra Antano ___.",
+     "options": [
+      "anūkai",
+      "anūkas",
+      "seneliai"
+     ],
+     "answer": "anūkai",
+     "tr": "Дети дочерей Антанаса — Матас и Угне. Матас и Угне — внуки Антанаса.",
+     "note": "anūkas → anūkai: двое детей — множественное число (и для мальчика с девочкой вместе). Seneliai — наоборот."
+    },
+    {
+     "q": "Inga — Mildos sesuo. Ingos mama — Aldona. Milda yra Aldonos ___.",
+     "options": [
+      "dukra",
+      "sesuo",
+      "anūkė"
+     ],
+     "answer": "dukra",
+     "tr": "Инга — сестра Милды. Мама Инги — Алдона. Милда — дочь Алдоны.",
+     "note": "У сестёр одна мама: для Алдоны Milda — dukra. Sesuo она для Инги."
+    },
+    {
+     "q": "Matas — Mildos sesers sūnus, o Ugnė — Mildos dukra. Matas yra Ugnės ___.",
+     "options": [
+      "pusbrolis",
+      "brolis",
+      "dėdė"
+     ],
+     "answer": "pusbrolis",
+     "tr": "Матас — сын сестры Милды, а Угне — дочь Милды. Матас — двоюродный брат Угне.",
+     "note": "Сын маминой сестры — pusbrolis. Brolis — сын тех же родителей, dėdė — мамин брат."
+    },
+    {
+     "q": "Ar tu turi brolį ar seserį? — Turiu seserį. — ___",
+     "options": [
+      "Vyresnę?",
+      "Vyresnį?",
+      "Vyresnes?"
+     ],
+     "answer": "Vyresnę?",
+     "tr": "У тебя есть брат или сестра? — Есть сестра. — Старшая?",
+     "note": "Turiu seserį (ką?) — короткий вопрос в том же падеже, роде и числе: Vyresnę? Vyresnį — о брате, vyresnes — о нескольких сёстрах.",
+     "prompt": "Что дальше?"
+    },
+    {
+     "q": "Mano sesuo dar studentė. — Ar ji ištekėjusi? — ___",
+     "options": [
+      "Ne, ji dar netekėjusi.",
+      "Ne, jis dar nevedęs.",
+      "Ne, ji vyresnė."
+     ],
+     "answer": "Ne, ji dar netekėjusi.",
+     "tr": "Моя сестра ещё студентка. — Она замужем? — Нет, она ещё не замужем.",
+     "note": "О женщине — ištekėjusi, netekėjusi; о мужчине — vedęs, nevedęs. Vyresnė — ответ на вопрос о возрасте.",
+     "prompt": "Что дальше?"
+    },
+    {
+     "q": "Aš turiu dvi dukras. O tu? — ___",
+     "options": [
+      "Aš turiu du sūnus.",
+      "Tu turi du sūnus.",
+      "Jis turi du sūnus."
+     ],
+     "answer": "Aš turiu du sūnus.",
+     "tr": "У меня две дочери. А у тебя? — У меня два сына.",
+     "note": "O tu? — «а ты?», по-русски здесь «а у тебя?»: отвечают о себе (aš turiu), а не о собеседнике (tu turi) и не о ком-то третьем (jis turi).",
+     "prompt": "Что дальше?"
+    },
+    {
+     "q": "Ar tavo šeima didelė? — Taip, turime keturis vaikus. O tavo? — ___",
+     "options": [
+      "Mano maža: vaikų dar neturime.",
+      "Mano mažas: vaikų dar neturime.",
+      "Mano mažos: vaikų dar neturime."
+     ],
+     "answer": "Mano maža: vaikų dar neturime.",
+     "tr": "У тебя большая семья? — Да, у нас четверо детей. А у тебя? — У меня маленькая: детей у нас ещё нет.",
+     "note": "O tavo? — встречный вопрос о семье. Šeima женского рода, ед. ч.: mano (šeima) maža, не mažas и не mažos.",
+     "prompt": "Что дальше?"
+    },
+    {
+     "q": "Ar tavo sesuo turi sūnų ar dukrą? — Dukrą. — ___",
+     "options": [
+      "Kiek jai metų?",
+      "Kiek jam metų?",
+      "Kiek jiems metų?"
+     ],
+     "answer": "Kiek jai metų?",
+     "tr": "У твоей сестры сын или дочь? — Дочь. — Сколько ей лет?",
+     "note": "Dukra — ji, поэтому jai. Jam — о сыне, jiems — о нескольких детях. Короткий ответ Dukrą — в винительном, как в вопросе.",
+     "prompt": "Что дальше?"
+    },
+    {
+     "q": "Mano močiutei septyniasdešimt metų. — Ar ji dar dirba? — ___",
+     "options": [
+      "Ne, ji jau nedirba.",
+      "Ne, ji dar nedirba.",
+      "Ne, jis jau nedirba."
+     ],
+     "answer": "Ne, ji jau nedirba.",
+     "tr": "Моей бабушке семьдесят лет. — Она ещё работает? — Нет, она уже не работает.",
+     "note": "dar — ещё, jau ne- — уже не: dar dirba → jau nedirba. Dar nedirba — «ещё не работает». Močiutė — ji, а не jis.",
+     "prompt": "Что дальше?"
     }
    ]
   },
@@ -306,7 +488,7 @@ window.LT_DATA.push({
    "id": "u2-gal",
    "title": "Turiu ką? — винительный",
    "subtitle": "2A · После глаголов, с числами, во времени.",
-   "rule": "<p><b>Ką?</b> — кого? что? Винительный падеж (<i lang=\"lt\">galininkas</i>) нужен:</p><ul><li>после переходных глаголов: <i lang=\"lt\">turėti, mylėti, mėgti, daryti, rašyti, skaityti, žiūrėti, matyti, girdėti, siųsti, pirkti, statyti, auginti, gerti, valgyti, dovanoti</i>;</li><li>после предлогов <i lang=\"lt\">į, pas, apie, per, pro, prieš, už, aplink</i>: <i lang=\"lt\">einu į kiną, važiuoju pas tėvus</i>;</li><li>во времени: когда? <i lang=\"lt\">pirmadienį, žiemą</i>; как долго? <i lang=\"lt\">dvi valandas</i>; как часто? <i lang=\"lt\">kiekvieną dieną</i>.</li></ul><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Kas?</th><th>Ką? ед. ч.</th><th>Ką? мн. ч.</th></tr><tr><td>butas</td><td>butą</td><td>butus</td></tr><tr><td>automobilis</td><td>automobilį</td><td>automobilius</td></tr><tr><td>obuolys</td><td>obuolį</td><td>obuolius</td></tr><tr><td>sūnus</td><td>sūnų</td><td>sūnus</td></tr><tr><td>televizorius</td><td>televizorių</td><td>televizorius</td></tr><tr><td>knyga</td><td>knygą</td><td>knygas</td></tr><tr><td>katė</td><td>katę</td><td>kates</td></tr><tr><td>šuo</td><td>šunį</td><td>šunis</td></tr><tr><td>sesuo</td><td>seserį</td><td>seseris</td></tr></table></div><p>Прилагательные меняются так же: <i lang=\"lt\">geras → gerą</i>, <i lang=\"lt\">didelis → didelį</i>, <i lang=\"lt\">gražus → gražų</i>; женский род: <i lang=\"lt\">gera → gerą, graži → gražią, didelė → didelę</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Числительное</th><th>м. р.</th><th>ж. р.</th></tr><tr><td>1</td><td>vieną</td><td>vieną</td></tr><tr><td>2</td><td>du</td><td>dvi</td></tr><tr><td>3</td><td>tris</td><td>tris</td></tr><tr><td>4</td><td>keturis</td><td>keturias</td></tr><tr><td>5</td><td>penkis</td><td>penkias</td></tr><tr><td>6</td><td>šešis</td><td>šešias</td></tr><tr><td>7</td><td>septynis</td><td>septynias</td></tr><tr><td>8</td><td>aštuonis</td><td>aštuonias</td></tr><tr><td>9</td><td>devynis</td><td>devynias</td></tr></table></div><p>После 1 существительное в единственном числе, после 2–9 — во множественном: <i lang=\"lt\">vieną brolį, du brolius, dvi seseris</i>. После <i lang=\"lt\">kiek</i> — родительный: <i lang=\"lt\">kiek studentų?</i></p>",
+   "rule": "<p><b>Ką?</b> — кого? что? Винительный падеж (<i lang=\"lt\">galininkas</i>) нужен:</p><ul><li>после переходных глаголов: <i lang=\"lt\">turėti, mylėti, mėgti, daryti, rašyti, skaityti, žiūrėti, matyti, girdėti, siųsti, pirkti, statyti, auginti, gerti, valgyti, dovanoti</i>;</li><li>после предлогов <i lang=\"lt\">į, pas, apie, per, pro, prieš, už, aplink</i>: <i lang=\"lt\">einu į kiną, važiuoju pas tėvus</i>;</li><li>во времени: когда? <i lang=\"lt\">pirmadienį, žiemą</i>; как долго? <i lang=\"lt\">dvi valandas</i>; как часто? <i lang=\"lt\">kiekvieną dieną</i>.</li></ul><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Kas?</th><th>Ką? ед. ч.</th><th>Ką? мн. ч.</th></tr><tr><td>butas</td><td>butą</td><td>butus</td></tr><tr><td>automobilis</td><td>automobilį</td><td>automobilius</td></tr><tr><td>obuolys</td><td>obuolį</td><td>obuolius</td></tr><tr><td>sūnus</td><td>sūnų</td><td>sūnus</td></tr><tr><td>televizorius</td><td>televizorių</td><td>televizorius</td></tr><tr><td>knyga</td><td>knygą</td><td>knygas</td></tr><tr><td>katė</td><td>katę</td><td>kates</td></tr><tr><td>šuo</td><td>šunį</td><td>šunis</td></tr><tr><td>sesuo</td><td>seserį</td><td>seseris</td></tr></table></div><p>Прилагательные меняются так же: <i lang=\"lt\">geras → gerą</i>, <i lang=\"lt\">didelis → didelį</i>, <i lang=\"lt\">gražus → gražų</i>; женский род: <i lang=\"lt\">gera → gerą, graži → gražią, didelė → didelę</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Числительное</th><th>м. р.</th><th>ж. р.</th></tr><tr><td>1</td><td>vieną</td><td>vieną</td></tr><tr><td>2</td><td>du</td><td>dvi</td></tr><tr><td>3</td><td>tris</td><td>tris</td></tr><tr><td>4</td><td>keturis</td><td>keturias</td></tr><tr><td>5</td><td>penkis</td><td>penkias</td></tr><tr><td>6</td><td>šešis</td><td>šešias</td></tr><tr><td>7</td><td>septynis</td><td>septynias</td></tr><tr><td>8</td><td>aštuonis</td><td>aštuonias</td></tr><tr><td>9</td><td>devynis</td><td>devynias</td></tr></table></div><p>После 1 существительное в единственном числе, после 2–9 — во множественном: <i lang=\"lt\">vieną brolį, du brolius, dvi seseris</i>. После <i lang=\"lt\">kiek</i> — родительный: <i lang=\"lt\">kiek studentų?</i></p><p>Прилагательные во множественном числе (<i lang=\"lt\">Ką?</i>): <i lang=\"lt\">geri → gerus, dideli → didelius, gražūs → gražius</i>; женский род: <i lang=\"lt\">geros → geras, didelės → dideles, gražios → gražias</i>.</p>",
    "items": [
     {
      "q": "Mano tėvai turi ___.",
@@ -650,6 +832,105 @@ window.LT_DATA.push({
      "answer": "darbą",
      "tr": "Мы говорим о работе.",
      "note": "apie + винительный."
+    },
+    {
+     "q": "Mūsų kaimynai augina ___ šunis.",
+     "options": [
+      "didelius",
+      "dideli",
+      "didelį"
+     ],
+     "answer": "didelius",
+     "tr": "Наши соседи держат больших собак.",
+     "note": "dideli → didelius: винительный мн. ч., мужской род. Didelį — об одной собаке."
+    },
+    {
+     "q": "Jie turi labai ___ vaikus.",
+     "options": [
+      "gražius",
+      "gražūs",
+      "gražų"
+     ],
+     "answer": "gražius",
+     "tr": "У них очень красивые дети.",
+     "note": "gražūs → gražius: винительный мн. ч., мужской род."
+    },
+    {
+     "q": "Sesuo dažnai perka ___ knygas.",
+     "options": [
+      "naujas",
+      "naujos",
+      "naują"
+     ],
+     "answer": "naujas",
+     "tr": "Сестра часто покупает новые книги.",
+     "note": "naujos → naujas: винительный мн. ч., женский род. С naujas (м. р., ед. ч.) совпадает только написание."
+    },
+    {
+     "q": "Vaikai mėgsta ___ bandeles.",
+     "options": [
+      "dideles",
+      "didelės",
+      "didelę"
+     ],
+     "answer": "dideles",
+     "tr": "Дети любят большие булочки.",
+     "note": "didelės → dideles: винительный мн. ч., женский род."
+    },
+    {
+     "q": "Aš turiu ___.",
+     "options": [
+      "vieną pusseserę",
+      "viena pusseserė",
+      "vienos pusseserės"
+     ],
+     "answer": "vieną pusseserę",
+     "tr": "У меня одна двоюродная сестра.",
+     "note": "viena pusseserė → vieną pusseserę: после turiu — винительный, и меняются оба слова."
+    },
+    {
+     "q": "Mano draugai turi ___.",
+     "options": [
+      "tris sūnus",
+      "trys sūnūs",
+      "trijų sūnų"
+     ],
+     "answer": "tris sūnus",
+     "tr": "У моих друзей три сына.",
+     "note": "trys sūnūs → tris sūnus: меняются оба слова. По-русски «три сына» — родительный, по-литовски после turi — винительный."
+    },
+    {
+     "q": "Mes turime du ___.",
+     "options": [
+      "naujus kaimynus",
+      "nauji kaimynai",
+      "naujų kaimynų"
+     ],
+     "answer": "naujus kaimynus",
+     "tr": "У нас два новых соседа.",
+     "note": "nauji kaimynai → naujus kaimynus: после turime du — винительный мн. ч., а не родительный, как в русском."
+    },
+    {
+     "q": "Mano sesuo turi ___.",
+     "options": [
+      "jaukų butą",
+      "jaukus butas",
+      "jaukaus buto"
+     ],
+     "answer": "jaukų butą",
+     "tr": "У моей сестры уютная квартира.",
+     "note": "jaukus butas → jaukų butą: меняются оба слова (-us → -ų, -as → -ą)."
+    },
+    {
+     "q": "___ studijuoja tavo sesuo? — Mediciną.",
+     "options": [
+      "Ką",
+      "Ko",
+      "Kas"
+     ],
+     "answer": "Ką",
+     "tr": "Что изучает твоя сестра? — Медицину.",
+     "note": "Ответ в винительном (mediciną) — значит, и вопрос Ką. Kas — «кто, что» (подлежащее); Ko спрашивают после отрицания."
     }
    ]
   },
@@ -916,6 +1197,17 @@ window.LT_DATA.push({
      "answer": "laikraščio",
      "tr": "Почему ты не читаешь газету?",
      "note": "t → č перед io: laikraštis → laikraščio."
+    },
+    {
+     "q": "___ tu nemėgsti? — Lietaus.",
+     "options": [
+      "Ko",
+      "Ką",
+      "Kas"
+     ],
+     "answer": "Ko",
+     "tr": "Чего ты не любишь? — Дождя.",
+     "note": "Nemėgsti — отрицание, поэтому родительный: Ko? — Lietaus. Без ne- спросили бы Ką tu mėgsti? — Lietų."
     }
    ]
   },
@@ -1175,7 +1467,7 @@ window.LT_DATA.push({
    "id": "u2-koks",
    "title": "Koks? Kokia? — внешность и характер",
    "subtitle": "2B · Род и число прилагательных.",
-   "rule": "<p><b>Koks? Kokia?</b> Прилагательное согласуется с существительным в роде и числе.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>м. р.</th><th>ж. р.</th><th>мн. ч. м. р.</th><th>мн. ч. ж. р.</th></tr><tr><td>geras</td><td>gera</td><td>geri</td><td>geros</td></tr><tr><td>gražus</td><td>graži</td><td>gražūs</td><td>gražios</td></tr><tr><td>didelis</td><td>didelė</td><td>dideli</td><td>didelės</td></tr></table></div><p>Прилагательные на <i lang=\"lt\">-us</i>: женский род на <b>-i</b> (<i lang=\"lt\">ramus → rami</i>), мужской род множественного числа на <b>-ūs</b> (<i lang=\"lt\">šviesūs plaukai</i>).</p><p><i lang=\"lt\">plaukai</i> (волосы) — мужского рода: <i lang=\"lt\">ilgi, trumpi, šviesūs, tamsūs</i>; <i lang=\"lt\">akys</i> (глаза) — женского: <i lang=\"lt\">mėlynos, žalios, rudos, didelės</i>.</p>",
+   "rule": "<p><b>Koks? Kokia?</b> Прилагательное согласуется с существительным в роде и числе.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>м. р.</th><th>ж. р.</th><th>мн. ч. м. р.</th><th>мн. ч. ж. р.</th></tr><tr><td>geras</td><td>gera</td><td>geri</td><td>geros</td></tr><tr><td>gražus</td><td>graži</td><td>gražūs</td><td>gražios</td></tr><tr><td>didelis</td><td>didelė</td><td>dideli</td><td>didelės</td></tr></table></div><p>Прилагательные на <i lang=\"lt\">-us</i>: женский род на <b>-i</b> (<i lang=\"lt\">ramus → rami</i>), мужской род множественного числа на <b>-ūs</b> (<i lang=\"lt\">šviesūs plaukai</i>).</p><p><i lang=\"lt\">plaukai</i> (волосы) — мужского рода: <i lang=\"lt\">ilgi, trumpi, šviesūs, tamsūs</i>; <i lang=\"lt\">akys</i> (глаза) — женского: <i lang=\"lt\">mėlynos, žalios, rudos, didelės</i>.</p><p><i lang=\"lt\">Koks?</i> меняется по роду и числу: <i lang=\"lt\">Kokie plaukai?</i> — <i lang=\"lt\">Tamsūs.</i> <i lang=\"lt\">Kokios akys?</i> — <i lang=\"lt\">Rudos.</i> <i lang=\"lt\">Koks charakteris?</i> — <i lang=\"lt\">Ramus.</i> На кого похож: <i lang=\"lt\">Į ką jis panašus?</i> — <i lang=\"lt\">Į senelį.</i></p><p><i lang=\"lt\">garbanoti</i> — кудрявые, <i lang=\"lt\">tiesūs</i> — прямые; <i lang=\"lt\">stambus</i> — крупный, <i lang=\"lt\">lieknas</i> — стройный, <i lang=\"lt\">sportiškas</i> — спортивный; <i lang=\"lt\">akiniai</i> — очки, <i lang=\"lt\">ūsai</i> — усы, <i lang=\"lt\">barzda</i> — борода; <i lang=\"lt\">atsakingas</i> — ответственный, <i lang=\"lt\">greitas</i> — быстрый; <i lang=\"lt\">liūdnas</i> — грустный, <i lang=\"lt\">linksmas</i> — весёлый.</p>",
    "items": [
     {
      "q": "Mano brolis labai ___.",
@@ -1403,6 +1695,219 @@ window.LT_DATA.push({
      ],
      "answer": "kantri",
      "tr": "Он терпеливый, его жена тоже терпеливая."
+    },
+    {
+     "type": "match",
+     "pairs": [
+      [
+       "akiniai",
+       "очки"
+      ],
+      [
+       "ūsai",
+       "усы"
+      ],
+      [
+       "barzda",
+       "борода"
+      ],
+      [
+       "garbanoti",
+       "кудрявые"
+      ],
+      [
+       "tiesūs",
+       "прямые"
+      ]
+     ],
+     "prompt": "Соедини пары: внешность"
+    },
+    {
+     "type": "match",
+     "pairs": [
+      [
+       "stambus",
+       "крупный"
+      ],
+      [
+       "lieknas",
+       "стройный"
+      ],
+      [
+       "sportiškas",
+       "спортивный"
+      ],
+      [
+       "atsakingas",
+       "ответственный"
+      ],
+      [
+       "greitas",
+       "быстрый"
+      ]
+     ],
+     "prompt": "Соедини пары: фигура и характер"
+    },
+    {
+     "q": "Kokios tavo sūnaus akys? — ___",
+     "options": [
+      "Žalios ir didelės.",
+      "Ilgi ir garbanoti.",
+      "Aukštas ir lieknas."
+     ],
+     "answer": "Žalios ir didelės.",
+     "tr": "Какие глаза у твоего сына? — Зелёные и большие.",
+     "note": "Kokios akys? — женский род, мн. ч.: žalios, didelės. Ilgi ir garbanoti — о волосах, aukštas ir lieknas — о самом сыне.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Koks jos vyro charakteris? — ___",
+     "options": [
+      "Jis ramus ir draugiškas.",
+      "Jis aukštas ir stambus.",
+      "Ji rami ir draugiška."
+     ],
+     "answer": "Jis ramus ir draugiškas.",
+     "tr": "Какой характер у её мужа? — Он спокойный и дружелюбный.",
+     "note": "Charakteris — это ramus, draugiškas. Aukštas ir stambus — внешность. Vyras — jis, а не ji.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Į ką panaši tavo dukra? — ___",
+     "options": [
+      "Ji panaši į močiutę.",
+      "Jis panašus į močiutę.",
+      "Taip, ji labai panaši."
+     ],
+     "answer": "Ji panaši į močiutę.",
+     "tr": "На кого похожа твоя дочь? — Она похожа на бабушку.",
+     "note": "Į ką? — отвечаем į + винительный: į močiutę. Dukra — ji, panaši. «Taip» отвечают на вопрос «да или нет» (Ar ...?), а не на вопрос Į ką?",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "Ar tavo sesuo vyresnė? — ___",
+     "options": [
+      "Ne, ji jaunesnė.",
+      "Ne, jis jaunesnis.",
+      "Ne, jos jaunesnės."
+     ],
+     "answer": "Ne, ji jaunesnė.",
+     "tr": "Твоя сестра старше? — Нет, она младше.",
+     "note": "Sesuo — ji: vyresnė, jaunesnė. Jaunesnis — о брате, jaunesnės — о нескольких сёстрах.",
+     "prompt": "Что ответить?"
+    },
+    {
+     "q": "___ — Trumpi ir tiesūs.",
+     "options": [
+      "Kokie jo plaukai?",
+      "Kokios jo akys?",
+      "Koks jo charakteris?"
+     ],
+     "answer": "Kokie jo plaukai?",
+     "tr": "Какие у него волосы? — Короткие и прямые.",
+     "note": "Trumpi, tiesūs — мужской род, мн. ч.: так говорят о plaukai, вопрос Kokie? Об akys спросили бы Kokios?",
+     "prompt": "О чём спросили?"
+    },
+    {
+     "q": "___ — Ne, jis turi tik ūsus.",
+     "options": [
+      "Ar tavo tėtis turi barzdą?",
+      "Kokios tavo tėčio akys?",
+      "Ar tavo teta turi akinius?"
+     ],
+     "answer": "Ar tavo tėtis turi barzdą?",
+     "tr": "У твоего папы есть борода? — Нет, у него только усы.",
+     "note": "«Ne» отвечает на вопрос с ar. Jis — о папе, не о тёте. Turi ką? — barzdą, ūsus, akinius.",
+     "prompt": "О чём спросили?"
+    },
+    {
+     "q": "Kas netinka? Plaukai:",
+     "options": [
+      "garbanoti",
+      "tiesūs",
+      "šviesūs",
+      "protingi"
+     ],
+     "answer": "protingi",
+     "tr": "Что не подходит? Волосы:",
+     "note": "Protingi — умные: это о людях, а не о волосах.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Akys:",
+     "options": [
+      "mėlynos",
+      "žalios",
+      "rudos",
+      "trumpos"
+     ],
+     "answer": "trumpos",
+     "tr": "Что не подходит? Глаза:",
+     "note": "Trumpos — короткие: так говорят о волосах (trumpi plaukai), а не о глазах.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Vyro išvaizda:",
+     "options": [
+      "lieknas",
+      "stambus",
+      "sportiškas",
+      "darbštus"
+     ],
+     "answer": "darbštus",
+     "tr": "Что не подходит? Внешность мужчины:",
+     "note": "Darbštus — трудолюбивый: это характер, а не внешность.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Moters išvaizda:",
+     "options": [
+      "aukšta",
+      "liekna",
+      "stambi",
+      "kantri"
+     ],
+     "answer": "kantri",
+     "tr": "Что не подходит? Внешность женщины:",
+     "note": "Kantri — терпеливая: это характер, а не внешность. Stambus → stambi, как kantrus → kantri.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Geras darbuotojas:",
+     "options": [
+      "atsakingas",
+      "darbštus",
+      "greitas",
+      "stambus"
+     ],
+     "answer": "stambus",
+     "tr": "Что не подходит? Хороший сотрудник:",
+     "note": "Stambus — крупный: это внешность, а не качество сотрудника.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Kas netinka? Gera darbuotoja:",
+     "options": [
+      "atsakinga",
+      "darbšti",
+      "kantri",
+      "aukšta"
+     ],
+     "answer": "aukšta",
+     "tr": "Что не подходит? Хорошая сотрудница:",
+     "note": "Aukšta — высокая: это внешность, а не качество сотрудницы.",
+     "prompt": "Лишнее слово"
+    },
+    {
+     "q": "Ji šiandien ne linksma, o ___.",
+     "options": [
+      "liūdna",
+      "liūdnas",
+      "liūdni"
+     ],
+     "answer": "liūdna",
+     "tr": "Сегодня она не весёлая, а грустная.",
+     "note": "liūdnas → liūdna: о женщине. Linksmas — весёлый, liūdnas — грустный."
     }
    ]
   },
@@ -2285,6 +2790,50 @@ window.LT_DATA.push({
      ],
      "answer": "parduotuvėje",
      "tr": "Продавец работает в магазине."
+    },
+    {
+     "q": "Jis moka dėstyti matematiką ir dirba universitete. Jis ___.",
+     "options": [
+      "dėstytojas",
+      "studentas",
+      "vertėjas"
+     ],
+     "answer": "dėstytojas",
+     "tr": "Он умеет преподавать математику и работает в университете. Он преподаватель.",
+     "note": "Dėstyti — преподавать: dėstytojas работает в университете (в школе — mokytojas)."
+    },
+    {
+     "q": "Jis dirba biure ir moka skaičiuoti pinigus. Jis ___.",
+     "options": [
+      "buhalteris",
+      "buhalterė",
+      "kurjeris"
+     ],
+     "answer": "buhalteris",
+     "tr": "Он работает в офисе и умеет считать деньги. Он бухгалтер.",
+     "note": "Skaičiuoti pinigus — считать деньги: это buhalteris. Jis — о мужчине: buhalteris, а о женщине — buhalterė."
+    },
+    {
+     "q": "Jis dirba parduotuvėje ir parduoda telefonus. Jis ___.",
+     "options": [
+      "pardavėjas",
+      "padavėjas",
+      "kirpėjas"
+     ],
+     "answer": "pardavėjas",
+     "tr": "Он работает в магазине и продаёт телефоны. Он продавец.",
+     "note": "Parduoti — продавать: pardavėjas. Не путай с padavėjas — официант."
+    },
+    {
+     "q": "Jis stato namus, mokyklas ir tiltus. Jis ___.",
+     "options": [
+      "statybininkas",
+      "ūkininkas",
+      "policininkas"
+     ],
+     "answer": "statybininkas",
+     "tr": "Он строит дома, школы и мосты. Он строитель.",
+     "note": "Statyti — строить: statybininkas."
     }
    ]
   },
@@ -2292,7 +2841,7 @@ window.LT_DATA.push({
    "id": "u2-ina",
    "title": "Kuo dirbi? — творительный",
    "subtitle": "2C · dirbti, būti, su.",
-   "rule": "<p><b>Kuo?</b> — кем? чем? Творительный падеж (<i lang=\"lt\">įnagininkas</i>):</p><ul><li>профессия: <i lang=\"lt\">dirbti kuo?</i> — <i lang=\"lt\">dirbu programuotoju</i>; <i lang=\"lt\">norėti būti, tapti kuo?</i> — <i lang=\"lt\">nori būti inžinieriumi, tapo direktoriumi</i>;</li><li>с кем? с чем? <i lang=\"lt\">su</i> + творительный: <i lang=\"lt\">su vyru, arbata su citrina</i>;</li><li>инструмент: <i lang=\"lt\">groti gitara</i> — играть на гитаре.</li></ul><p><b>Но:</b> с <i lang=\"lt\">yra / esu</i> в настоящем времени — именительный: <i lang=\"lt\">Mano tėvas yra gydytojas</i>, но <i lang=\"lt\">dirba gydytoju</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Kas?</th><th>Kuo? ед. ч.</th><th>Kuo? мн. ч.</th></tr><tr><td>programuotojas</td><td>programuotoju</td><td>programuotojais</td></tr><tr><td>treneris</td><td>treneriu</td><td>treneriais</td></tr><tr><td>sūnus</td><td>sūnumi</td><td>sūnumis</td></tr><tr><td>inžinierius</td><td>inžinieriumi</td><td>inžinieriais</td></tr><tr><td>mokytoja</td><td>mokytoja</td><td>mokytojomis</td></tr><tr><td>buhalterė</td><td>buhaltere</td><td>buhalterėmis</td></tr></table></div><p>Слова на <i lang=\"lt\">-a</i>: творительный ед. ч. пишется как именительный (<i lang=\"lt\">dirba mokytoja</i>).</p>",
+   "rule": "<p><b>Kuo?</b> — кем? чем? Творительный падеж (<i lang=\"lt\">įnagininkas</i>):</p><ul><li>профессия: <i lang=\"lt\">dirbti kuo?</i> — <i lang=\"lt\">dirbu programuotoju</i>; <i lang=\"lt\">norėti būti, tapti kuo?</i> — <i lang=\"lt\">nori būti inžinieriumi, tapo direktoriumi</i>;</li><li>с кем? с чем? <i lang=\"lt\">su</i> + творительный: <i lang=\"lt\">su vyru, arbata su citrina</i>;</li><li>инструмент: <i lang=\"lt\">groti gitara</i> — играть на гитаре.</li></ul><p><b>Но:</b> с <i lang=\"lt\">yra / esu</i> в настоящем времени — именительный: <i lang=\"lt\">Mano tėvas yra gydytojas</i>, но <i lang=\"lt\">dirba gydytoju</i>.</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>Kas?</th><th>Kuo? ед. ч.</th><th>Kuo? мн. ч.</th></tr><tr><td>programuotojas</td><td>programuotoju</td><td>programuotojais</td></tr><tr><td>treneris</td><td>treneriu</td><td>treneriais</td></tr><tr><td>sūnus</td><td>sūnumi</td><td>sūnumis</td></tr><tr><td>inžinierius</td><td>inžinieriumi</td><td>inžinieriais</td></tr><tr><td>mokytoja</td><td>mokytoja</td><td>mokytojomis</td></tr><tr><td>buhalterė</td><td>buhaltere</td><td>buhalterėmis</td></tr></table></div><p>Слова на <i lang=\"lt\">-a</i>: творительный ед. ч. пишется как именительный (<i lang=\"lt\">dirba mokytoja</i>).</p><p>Внешность: <i lang=\"lt\">su akiniais</i> — в очках, <i lang=\"lt\">su ūsais</i> — с усами, <i lang=\"lt\">su barzda</i> — с бородой. Мн. ч. на <i lang=\"lt\">-ai</i> в творительном — <i lang=\"lt\">-ais</i>: <i lang=\"lt\">akiniai → su akiniais</i>.</p>",
    "items": [
     {
      "q": "Mano mama dirba ___.",
@@ -2529,6 +3078,313 @@ window.LT_DATA.push({
      ],
      "answer": "specialistu",
      "tr": "Он стал хорошим специалистом."
+    },
+    {
+     "q": "Moteris su ___ — mano teta.",
+     "options": [
+      "akiniais",
+      "akiniai",
+      "akinius"
+     ],
+     "answer": "akiniais",
+     "tr": "Женщина в очках — моя тётя.",
+     "note": "akiniai → akiniais: su + творительный, мн. ч. на -ais. По-русски «в очках», по-литовски su akiniais."
+    },
+    {
+     "q": "Nuotraukoje mano brolis su ūsais ir ___.",
+     "options": [
+      "barzda",
+      "barzdą",
+      "barzdos"
+     ],
+     "answer": "barzda",
+     "tr": "На фото мой брат с усами и бородой.",
+     "note": "-a: творительный ед. ч. пишется как именительный — su barzda. Ūsai → su ūsais (мн. ч. на -ais)."
+    }
+   ]
+  },
+  {
+   "id": "u2-veiksmai",
+   "title": "Siunčiu, randu, sakau — настоящее время: новые глаголы",
+   "subtitle": "2+ · Новые глаголы по типам a, i, o: siunčia, myli, ieško; man trūksta.",
+   "rule": "<p>Настоящее время строится от второй основной формы — 3-го лица: <i lang=\"lt\">siųsti – siunčia – siuntė</i>. Её последняя буква показывает тип и окончания (<i lang=\"lt\">aš, tu, jis / ji / jie / jos, mes, jūs</i>):</p><ul><li><i lang=\"lt\">-a</i>: <i lang=\"lt\">-u, -i, -a, -ame, -ate</i>; если на <i lang=\"lt\">-ia</i>, то <i lang=\"lt\">aš</i> на <i lang=\"lt\">-iu</i>;</li><li><i lang=\"lt\">-i</i>: <i lang=\"lt\">-iu, -i, -i, -ime, -ite</i>;</li><li><i lang=\"lt\">-o</i>: <i lang=\"lt\">-au, -ai, -o, -ome, -ote</i>.</li></ul><div class=\"table-wrap\"><table lang=\"lt\"><tr><th>три формы</th><th>aš</th><th>по-русски</th></tr><tr><td>rasti – randa – rado</td><td>randu</td><td>находить</td></tr><tr><td>priimti – priima – priėmė</td><td>priimu</td><td>принимать</td></tr><tr><td>uždirbti – uždirba – uždirbo</td><td>uždirbu</td><td>зарабатывать</td></tr><tr><td>galvoti – galvoja – galvojo</td><td>galvoju</td><td>думать</td></tr><tr><td>skaičiuoti – skaičiuoja – skaičiavo</td><td>skaičiuoju</td><td>считать</td></tr><tr><td>siųsti – siunčia – siuntė</td><td>siunčiu</td><td>отправлять</td></tr><tr><td>klausti – klausia – klausė</td><td>klausiu</td><td>спрашивать</td></tr><tr><td>versti – verčia – vertė</td><td>verčiu</td><td>переводить</td></tr><tr><td>išsiskirti – išsiskiria – išsiskyrė</td><td>išsiskiriu</td><td>разводиться</td></tr><tr><td>mylėti – myli – mylėjo</td><td>myliu</td><td>любить (кого)</td></tr><tr><td>sakyti – sako – sakė</td><td>sakau</td><td>говорить, сказать (что)</td></tr><tr><td>atsakyti – atsako – atsakė</td><td>atsakau</td><td>отвечать</td></tr><tr><td>ieškoti – ieško – ieškojo</td><td>ieškau</td><td>искать</td></tr><tr><td>trūkti – trūksta – trūko</td><td>man trūksta</td><td>не хватать</td></tr></table></div><p><b>Ловушки.</b> «Не хватает» — всегда <i lang=\"lt\">trūksta</i>, 3-е лицо: кому — <i lang=\"lt\">man, tau, mums</i>, чего — родительный: <i lang=\"lt\">mums trūksta kėdžių</i>. В <i lang=\"lt\">išsiskirti</i> возвратное <i lang=\"lt\">-si-</i> стоит после приставки, внутри слова: <i lang=\"lt\">išsiskiria</i>, а не «išskiriasi». Не путай: <i lang=\"lt\">klausiu</i> — спрашиваю (<i lang=\"lt\">klausti</i>), <i lang=\"lt\">klausau</i> — слушаю (<i lang=\"lt\">klausyti</i>).</p>",
+   "items": [
+    {
+     "q": "Kodėl jūs ___ man dokumentų?",
+     "options": [
+      "nesiuntate",
+      "nesiunčiate",
+      "nesiunčiame"
+     ],
+     "answer": "nesiunčiate",
+     "tr": "Почему вы не отправляете мне документы?",
+     "note": "siųsti → nesiunčiate. Настоящее — от siunčia: jūs siunčiate; отрицание пишется слитно."
+    },
+    {
+     "q": "Nežinau adreso, todėl ___, kur gyvena Lina.",
+     "options": [
+      "klausiu",
+      "klausau",
+      "klausia"
+     ],
+     "answer": "klausiu",
+     "tr": "Не знаю адреса, поэтому спрашиваю, где живёт Лина.",
+     "note": "klausti → klausiu. Klausiu (от klausia) — спрашиваю; klausau — слушаю, это klausyti."
+    },
+    {
+     "q": "Atsiprašau, vėluoju: ___ jūsų biuro.",
+     "options": [
+      "neranda",
+      "nerandau",
+      "nerandu"
+     ],
+     "answer": "nerandu",
+     "tr": "Извините, опаздываю: никак не найду ваш офис.",
+     "note": "rasti → nerandu. Настоящее — от randa (тип a): randu, а не «randau»."
+    },
+    {
+     "q": "Laba diena! Ar jūs ___ korteles?",
+     "options": [
+      "priimate",
+      "priimite",
+      "priimame"
+     ],
+     "answer": "priimate",
+     "tr": "Добрый день! Вы принимаете карты?",
+     "note": "priimti → priimate. Priima — тип a: jūs priimate."
+    },
+    {
+     "q": "Jonai, ačiū, kad ___ į laiškus ir savaitgalį.",
+     "options": [
+      "atsaki",
+      "atsako",
+      "atsakai"
+     ],
+     "answer": "atsakai",
+     "tr": "Йонас, спасибо, что отвечаешь на письма и в выходные.",
+     "note": "atsakyti → atsakai. Atsako — тип o: atsakau, atsakai."
+    },
+    {
+     "q": "Dirbu centre ir ___ buto netoli darbo.",
+     "options": [
+      "ieškoju",
+      "ieškau",
+      "ieško"
+     ],
+     "answer": "ieškau",
+     "tr": "Работаю в центре и ищу квартиру недалеко от работы.",
+     "note": "ieškoti → ieškau. Ieško — тип o: ieškau, а не «ieškoju»."
+    },
+    {
+     "q": "Mano tėvai nesupranta lietuviškai, todėl aš jiems ___ laiškus.",
+     "options": [
+      "verčiu",
+      "vertu",
+      "verčia"
+     ],
+     "answer": "verčiu",
+     "tr": "Мои родители не понимают по-литовски, поэтому я перевожу им письма.",
+     "note": "versti → verčiu. Настоящее — от verčia: -ia → -iu."
+    },
+    {
+     "q": "Man čia ___ draugų ir šeimos.",
+     "options": [
+      "trūkstu",
+      "trūksta",
+      "trūka"
+     ],
+     "answer": "trūksta",
+     "tr": "Мне здесь не хватает друзей и семьи.",
+     "note": "trūkti → trūksta. «Мне не хватает» — man trūksta: глагол всегда в 3-м лице, чего — в родительном: draugų."
+    },
+    {
+     "q": "Tu esi mano sesuo ir aš tave ___.",
+     "options": [
+      "myliu",
+      "mylu",
+      "myli"
+     ],
+     "answer": "myliu",
+     "tr": "Ты моя сестра, и я тебя люблю.",
+     "note": "mylėti → myliu. Myli — тип i: aš myliu, а не «mylu»."
+    },
+    {
+     "q": "Banke mes visą dieną ___ pinigus.",
+     "options": [
+      "skaičiuome",
+      "skaičiuojate",
+      "skaičiuojame"
+     ],
+     "answer": "skaičiuojame",
+     "tr": "В банке мы весь день считаем деньги.",
+     "note": "skaičiuoti → skaičiuojame. От skaičiuoja: -j- остаётся во всех лицах."
+    },
+    {
+     "q": "Filme vyras ir žmona ___.",
+     "options": [
+      "išskiriasi",
+      "išsiskiria",
+      "išsiskiriate"
+     ],
+     "answer": "išsiskiria",
+     "tr": "В фильме муж и жена разводятся.",
+     "note": "išsiskirti → išsiskiria. Возвратное -si- стоит после приставки iš-, а не в конце слова."
+    },
+    {
+     "q": "Tu man ___ savo telefono numerio.",
+     "options": [
+      "nesakai",
+      "nesaki",
+      "nesako"
+     ],
+     "answer": "nesakai",
+     "tr": "Ты не говоришь мне свой номер телефона.",
+     "note": "sakyti → nesakai. Sako — тип o: sakau, sakai. После отрицания — родительный: numerio."
+    },
+    {
+     "q": "Mano brolis daug dirba, bet daug ___.",
+     "options": [
+      "neuždirbia",
+      "neuždirbi",
+      "neuždirba"
+     ],
+     "answer": "neuždirba",
+     "tr": "Мой брат много работает, но зарабатывает немного.",
+     "note": "uždirbti → neuždirba. Как dirbti → dirba: тип a, без -i-."
+    },
+    {
+     "q": "Ką jūs ___ apie naują vadovą?",
+     "options": [
+      "galvote",
+      "galvojate",
+      "galvojame"
+     ],
+     "answer": "galvojate",
+     "tr": "Что вы думаете о новом руководителе?",
+     "note": "galvoti → galvojate. От galvoja: galvoju, galvojate — не «galvote»."
+    }
+   ]
+  },
+  {
+   "id": "u2-bendratis",
+   "title": "Galiu padėti, noriu žinoti — глагол + инфинитив",
+   "subtitle": "2+ · Второй глагол в инфинитиве: galiu, noriu, reikia, turiu; при отрицании дополнение в родительном.",
+   "rule": "<p>После <i lang=\"lt\">galėti</i> (мочь) и <i lang=\"lt\">norėti</i> (хотеть) второй глагол стоит в инфинитиве на <i lang=\"lt\">-ti</i>, как в русском. Спрягается только первый:</p><div class=\"table-wrap\"><table lang=\"lt\"><tr><th></th><th>первый глагол</th><th>второй — инфинитив</th></tr><tr><td>aš</td><td>galiu, noriu</td><td>padėti</td></tr><tr><td>tu</td><td>gali, nori</td><td>padėti</td></tr><tr><td>jis, ji, jie, jos</td><td>gali, nori</td><td>padėti</td></tr><tr><td>mes</td><td>galime, norime</td><td>padėti</td></tr><tr><td>jūs</td><td>galite, norite</td><td>padėti</td></tr></table></div><ul><li><b>Отрицание</b> — на первом глаголе: <i lang=\"lt\">negaliu ateiti</i> — не могу прийти. <i lang=\"lt\">Galiu neateiti</i> значит другое: «могу не приходить».</li><li><b>Дополнение</b> после отрицательной пары — в родительном, как после <i lang=\"lt\">neturiu</i>: <i lang=\"lt\">galiu rašyti laišką → negaliu rašyti laiško</i>.</li><li><i lang=\"lt\">Reikia</i> + инфинитив — <b>надо</b>. Кому надо — <i lang=\"lt\">man, tau, mums</i>: <i lang=\"lt\">man reikia eiti</i> — мне надо идти.</li><li><i lang=\"lt\">Turėti</i> + инфинитив — <b>должен</b>: <i lang=\"lt\">mes turime mokytis</i> — мы должны учиться. Без второго глагола <i lang=\"lt\">turiu</i> — «у меня есть»: <i lang=\"lt\">turiu laiko</i>.</li></ul><p><b>Ловушка:</b> не спрягай оба глагола — не «galiu padedu», а <i lang=\"lt\">galiu padėti</i>. Вопрос «что?» к такой паре — <i lang=\"lt\">Ką?</i>: <i lang=\"lt\">Ką norite valgyti?</i></p>",
+   "items": [
+    {
+     "q": "Aš kalbu angliškai ir galiu ___ tavo tekstą.",
+     "options": [
+      "išverčiu",
+      "išversti",
+      "išverčia"
+     ],
+     "answer": "išversti",
+     "tr": "Я говорю по-английски и могу перевести твой текст.",
+     "note": "После galiu второй глагол — в инфинитиве: galiu išversti."
+    },
+    {
+     "q": "Извините, мы не можем ждать.",
+     "options": [
+      "Atsiprašome, mes negalime laukti.",
+      "Atsiprašome, mes galime nelaukti.",
+      "Atsiprašome, mes negalime laukiame."
+     ],
+     "answer": "Atsiprašome, mes negalime laukti.",
+     "note": "Ne- стоит на первом глаголе, второй — в инфинитиве: negalime laukti. Galime nelaukti — «можем не ждать».",
+     "prompt": "Как это по-литовски?",
+     "lang": "ru"
+    },
+    {
+     "q": "Ar gali ___ man rytoj? Šiandien aš dirbu.",
+     "options": [
+      "paskambinti",
+      "paskambini",
+      "paskambink"
+     ],
+     "answer": "paskambinti",
+     "tr": "Можешь позвонить мне завтра? Сегодня я работаю.",
+     "note": "После gali — инфинитив: gali paskambinti. Paskambink — просьба, она стоит без gali."
+    },
+    {
+     "q": "Вечером я не могу пить кофе.",
+     "options": [
+      "Vakare aš negaliu gerti kavą.",
+      "Vakare aš galiu negerti kavos.",
+      "Vakare aš negaliu gerti kavos."
+     ],
+     "answer": "Vakare aš negaliu gerti kavos.",
+     "note": "После отрицательной пары дополнение — в родительном: galiu gerti kavą, но negaliu gerti kavos.",
+     "prompt": "Как это по-литовски?",
+     "lang": "ru"
+    },
+    {
+     "q": "Šeštadienį mes galime ___ į Trakus.",
+     "options": [
+      "važiuojame",
+      "gyventi",
+      "važiuoti"
+     ],
+     "answer": "važiuoti",
+     "tr": "В субботу мы можем поехать в Тракай.",
+     "note": "Спрягается только galime, второй глагол — инфинитив. Куда? į Trakus — važiuoti; gyventi — где? Trakuose."
+    },
+    {
+     "q": "Aš negaliu ___ be telefono.",
+     "options": [
+      "gyventi",
+      "gyvenu",
+      "gyvena"
+     ],
+     "answer": "gyventi",
+     "tr": "Я не могу жить без телефона.",
+     "note": "Negaliu + инфинитив: отрицание — на первом глаголе, второй не меняется."
+    },
+    {
+     "q": "Что твои дети хотят делать летом?",
+     "options": [
+      "Ką tavo vaikai nori daro vasarą?",
+      "Ką tavo vaikai nori daryti vasarą?",
+      "Kas tavo vaikai nori daryti vasarą?"
+     ],
+     "answer": "Ką tavo vaikai nori daryti vasarą?",
+     "note": "После nori — инфинитив: daryti. «Что?» здесь — дополнение, поэтому Ką?, а не Kas?",
+     "prompt": "Как это по-литовски?",
+     "lang": "ru"
+    },
+    {
+     "q": "Aš noriu ___ geru tėvu.",
+     "options": [
+      "esu",
+      "būti",
+      "turėti"
+     ],
+     "answer": "būti",
+     "tr": "Я хочу быть хорошим отцом.",
+     "note": "После noriu — инфинитив. Kuo? geru tėvu (творительный) — это būti; turėti — ką? gerą tėvą."
+    },
+    {
+     "q": "Мне надо много читать по-литовски.",
+     "options": [
+      "Man reikia daug skaityti lietuviškai.",
+      "Man reikia daug skaitau lietuviškai.",
+      "Aš reikia daug skaityti lietuviškai."
+     ],
+     "answer": "Man reikia daug skaityti lietuviškai.",
+     "note": "Надо — reikia + инфинитив. Кому надо — man, а не aš; reikia не меняется.",
+     "prompt": "Как это по-литовски?",
+     "lang": "ru"
+    },
+    {
+     "q": "Сегодня я должен работать до вечера.",
+     "options": [
+      "Šiandien man turiu dirbti iki vakaro.",
+      "Šiandien aš turiu dirbti iki vakaro.",
+      "Šiandien aš turiu dirbu iki vakaro."
+     ],
+     "answer": "Šiandien aš turiu dirbti iki vakaro.",
+     "note": "Должен — turėti + инфинитив: aš turiu dirbti. Подлежащее здесь aš; man стоит при reikia.",
+     "prompt": "Как это по-литовски?",
+     "lang": "ru"
     }
    ]
   }
@@ -2568,10 +3424,20 @@ window.LT_DATA.push({
    ]
   },
   {
+   "id": "t-2p",
+   "code": "2+",
+   "title": "Papildomi pratimai",
+   "subtitle": "Дополнительное задание: настоящее время новых глаголов, глагол + инфинитив, перевод с русского.",
+   "from": [
+    "u2-veiksmai",
+    "u2-bendratis"
+   ]
+  },
+  {
    "id": "t-2d",
    "code": "2D",
    "title": "Svarbiausi dalykai — повторение",
-   "subtitle": "Все задания 2A–2C вперемешку.",
+   "subtitle": "Все задания 2A–2C и 2+ вперемешку.",
    "from": [
     "u2-seima",
     "u2-gal",
@@ -2581,7 +3447,9 @@ window.LT_DATA.push({
     "u2-buvau",
     "u2-liep",
     "u2-prof",
-    "u2-ina"
+    "u2-ina",
+    "u2-veiksmai",
+    "u2-bendratis"
    ]
   }
  ]
